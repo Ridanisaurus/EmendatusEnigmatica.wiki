@@ -24,3 +24,11 @@
 - `"oreBlockType"`: If the material is not an Alloy, this field should be defined to determine whether the material is `metal` or `gem` based.
 
 - `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold` `1: Stone` `2: Iron` `3: Diamond` `4: Netherite`
+
+- `"hasParticle"`: If set to `true`, the Ore of this material will have a particles, similar to how Redstone is to an extent.
+
+- `"isBurnable"`: If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fueld.
+
+- `"burnTime"`: Determines the efficiency of the Material as a burnable fuel. The default should be `1600` which is similar to Vanilla Coal, which can smelt/process 8 items.
+
+# Material Color Data:
