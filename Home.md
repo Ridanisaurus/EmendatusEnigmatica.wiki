@@ -1,3 +1,4 @@
-Welcome to the Emendatus Enigmatica V2 Wiki!
+# Welcome to the Emendatus Enigmatica wiki!
 
-The next couple of pages should provide you with explanation of all the newly added feature to V2 of the mod, and a handful of templates, and instructions to be used by Modpack Developers when creating their own materials, strata, and generation features.
+This Wiki will help you find information on how to register your own materials, and setup their world generation features. 
+Most, if not all newly added features should have their own respective section here, and if anything is mission and/or you are not sure how to set up, please don't hesitate to reach out to me on Discord.
