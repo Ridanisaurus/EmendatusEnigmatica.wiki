@@ -32,12 +32,63 @@
 ## Material Compat Data:
 While EE comes with compat integration for many mod recipes, some recipes require additional information such as the secondary outputs of Thermal and Create. The below fields are used to determine these values.
 ### Create [Crushing]:
-Crushing recipe is generated when the Material contains an Ore and Crushed Ore processed types.
+Crushing recipe is generated when the Material contains `Ore and Crushed Ore` processed types.
 - `"firstOutputCount"`: Determines the count of the item created for the 1st output.
 - `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
 - `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
 ### Create [Splashing]:
-Splashing recipe is generated when the Material contains an Crushed Ore and Nugget processed types.
-- `"secondOutput"`: Determines the the item created for the 2nd output.
+Splashing recipe is generated when the Material contains `Crushed Ore and Nugget` processed types.
+- `"secondOutput"`: Determines the item created for the 2nd output.
 - `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
 - `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
+### Thermal [Pulvering]:
+Pulverizer recipe is generated when the Material contains `Ingot and Dust` `Gem and Dust` `Ore and Dust` `Ore and Gem` processed types.
+- `"firstOutputCount"`: Determines the count of the item created for the 1st output.
+- `"firstOutputChance"`: Determines the chance of the item created for the 1st output.
+- `"secondOutput"`: Determines the item created for the 2nd output.
+- `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
+- `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
+### Thermal [Induction Smelting]:
+Splashing recipe is generated when the Material contains an `Dust and Ingot` `Ore and Ingot` `Ore and Gem` processed types. It also supports the creation of Alloy recipes based on the input of items in this section.
+- `"firstOutputCount"`: Determines the count of the item created for the 1st output.
+- `"firstOutputChance"`: Determines the chance of the item created for the 1st output.
+- `"secondOutput"`: Determines the item created for the 2nd output.
+- `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
+- `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
+
+- `"firstInput"`: Determines the item used for the 1st input for an Alloy.
+- `"firstInputCount"`: Determines the count of the item used for the 1st input for an Alloy.
+- `"secondInput"`: Determines the item used for the 2nd input for an Alloy.
+- `"secondInputCount"`: Determines the count of the item used for the 2nd input for an Alloy.
+- `"thirdInput"`: Determines the item used for the 3rd input for an Alloy.
+- `"thirdInputCount"`: Determines the count of the item used for the 3rd input for an Alloy.
+
+## List of Mod Compat:
+**Note:** If a mod you want is missing, you can either request it on Github, or create your own recipe through other means like KubeJS.
+- Ars Nouveau: Crushing Spell Recipes.
+- Blood Magic: Gravels, and Fragments.
+- Create: Crushed Ores and Recipes.
+- Mekanism: Slurries, Dirty Dusts, Crystals, Shards, and Clumps.
+- Occultism: Spirit Crushing Recipes.
+- Thermal: Recipes.
+
+## List of Processed Types:
+- `storage_block`
+- `ingot`
+- `gem`
+- `ore`
+- `raw`
+- `nugget`
+- `dust`
+- `plate`
+- `gear`
+- `rod`
+- `fluid`
+- `slurry`
+- `crystal`
+- `shard`
+- `clump`
+- `dirty_dust`
+- `fragment`
+- `gravel`
+- `crushed_ore`
