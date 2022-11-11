@@ -23,10 +23,4 @@
 # Material Properties Data:
 - `"oreBlockType"`: If the material is not an Alloy, this field should be defined to determine whether the material is `metal` or `gem` based.
 
-- `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: 
-
-```0: Wood/Gold```
-```1: Stone```
-```2: Iron```
-```3: Diamond```
-```4: Netherite```
+- `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold``1: Stone``2: Iron``3: Diamond``4: Netherite`
