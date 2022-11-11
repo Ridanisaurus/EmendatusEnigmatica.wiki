@@ -11,6 +11,21 @@
 
 ***
 
-# Material Data:
-- `"id"` [Required]: This field is used for all registry naming conventions, and should be a unique identifier for each material.
-- `"source"` [Required]: This field identifies whether the material added is `vanilla`, `modded`, or `alloy` which affects recipes, and other data generation.
+# Material Core Data:
+- `"id"` [Required]: Used for all registry naming conventions, and should be a unique identifier for each material.
+
+- `"source"` [Required]: Identifies whether the material added is `vanilla`, `modded`, or `alloy` which affects recipes, and other data generation.
+
+- `"localizedName"` [Required]: Needed for the generation of the lang (en_us) entries of the materials.
+
+- `"processedType"` [Required]: A list object which contains a list of strings of any supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). For a complete list of supported Processed Types, please [CLICK HERE].
+
+# Material Properties Data:
+- `"oreBlockType"`: If the material is not an Alloy, this field should be defined to determine whether the material is `metal` or `gem` based.
+
+- `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: 
+```0: Wood/Gold
+1: Stone
+2: Iron
+3: Diamond
+4: Netherite```
