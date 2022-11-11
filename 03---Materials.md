@@ -30,3 +30,5 @@
 - `"highlightColor", "baseColor", "shadeColor"`: Used to tint textures if no actual texture is provided through a Resource Pack.
 
 # Material Compat Data:
+While EE comes with compat integration for many mod recipes, some recipes require additional information such as the secondary outputs of Thermal and Create. The below fields are used to determine these values.
+### Create:
