@@ -11,24 +11,33 @@
 
 ***
 
-# Material Core Data [Required]:
+## Material Core Data [Required]:
 - `"id"`: Used for all registry naming conventions, and should be a unique identifier for each material.
 - `"source"`: Identifies whether the material added is `vanilla`, `modded`, or `alloy` which affects recipes, and other data generation.
 - `"localizedName"`: Needed for the generation of the lang (en_us) entries of the materials.
 - `"processedType"`: A list object which contains a list of strings of any supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). For a complete list of supported Processed Types, please [CLICK HERE].
 
-# Material Properties Data:
+## Material Properties Data:
 - `"oreBlockType"`: If the material is not an Alloy, this field should be defined to determine whether the material is `metal` or `gem` based.
 - `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold` `1: Stone` `2: Iron` `3: Diamond` `4: Netherite`
 - `"hasParticle"`: If set to `true`, the Ore of this material will have a particles, similar to how Redstone is to an extent.
 - `"isBurnable"`: If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fueld.
 - `"burnTime"`: Determines the efficiency of the Material as a burnable fuel. The default should be `1600` which is similar to Vanilla Coal, which can smelt/process 8 items.
 
-# Material Color Data [Hexadecimal value without the #]:
+## Material Color Data [Hexadecimal value without the #]:
 - `"fluidColor"`: Used to tint the Fluid and Fluid Bucket of the Material.
 - `"particlesColor"`: Used for the particle color of the Material Ores if `hasParticle` is set to true.
 - `"highlightColor", "baseColor", "shadeColor"`: Used to tint textures if no actual texture is provided through a Resource Pack.
 
-# Material Compat Data:
+## Material Compat Data:
 While EE comes with compat integration for many mod recipes, some recipes require additional information such as the secondary outputs of Thermal and Create. The below fields are used to determine these values.
-### Create:
+### Create [Crushing]:
+Crushing recipe is generated when the Material contains an Ore and Crushed Ore processed types.
+- `"firstOutputCount"`: Determines the count of the item created for the 1st output.
+- `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
+- `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
+### Create [Splashing]:
+Splashing recipe is generated when the Material contains an Crushed Ore and Nugget processed types.
+- `"secondOutput"`: Determines the the item created for the 2nd output.
+- `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
+- `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
