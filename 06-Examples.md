@@ -135,3 +135,8 @@ A couple of examples of material files for a Modded Metal, a Vanilla Gem, and an
   }
 }
 ```
+
+***
+
+## Strata:
+A couple of examples of strata files for a Modded, and a Vanilla type.
