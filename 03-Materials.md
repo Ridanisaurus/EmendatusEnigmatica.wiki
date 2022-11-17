@@ -10,7 +10,7 @@
 
 ***
 
-## Material Core module <sub>[All fields are Required]</sub>:
+## Material Core module <sup>[All fields are Required]</sup>:
 - `"id"`: Used for all registry naming conventions, and should be a unique identifier for each material.
 - `"source"`: Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
 - `"localizedName"`: Used for the generation of the lang (en_us) entries of the material.
