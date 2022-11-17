@@ -8,9 +8,12 @@ Note: EE does not come with any pre-configured strata, and therefore creation of
 
 ***
 
-## Strata Core module _[All fields are Required]_:
-- `"id"`: Used for all registry naming conventions, and should be a unique identifier for each strata. 
-- `"baseTexture"`: A Resource Location string of the strata type's texture.
-- `"suffix"`: Used for ore registry and data generation of that specific strata.
-- `"fillerType"`: Used to determine a list of Strata for each ore generation feature.
-- `"localizedName"`: Used for the generation of the lang (en_us) entries of the material.
+## Strata Core module:
+- `"id"` _[Required]_: Used for all registry naming conventions, and should be a unique identifier for each strata. 
+- `"baseTexture"` _[Required]_: A Resource Location string of the strata type's texture.
+- `"suffix"` _[Required]_: Used for ore registry and data generation of that specific strata.
+- `"fillerType"` _[Required]_: Used to determine a list of Strata for each ore generation feature.
+- `"localizedName"` _[Required]_: Used for the generation of the lang (en_us) entries of the material.
+- `"harvestTool"`: Determines the harvest tool requirement for the strata ore block. Only Vanilla tools are accepted, and they are the following: `pickaxe` `axe` `hoe` `shovel`
+- `"hardness"`: Determines the hardness of the strata ore block.
+- `"resistance"` Determines the resistance of the strata ore block.
