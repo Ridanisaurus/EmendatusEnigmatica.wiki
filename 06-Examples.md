@@ -140,3 +140,150 @@ A couple of examples of material files for a Modded Metal, a Vanilla Gem, and an
 
 ## Strata:
 A couple of examples of strata files for a Modded, and a Vanilla type.
+
+### Example 1: Minecraft Sand [Vanilla Type]
+```
+{
+  "id": "minecraft_sand",
+  "baseTexture": "minecraft:block/sand",
+  "suffix": "sand",
+  "fillerType": "minecraft:sand",
+  "localizedName": "Sand",
+  "harvestTool": "shovel",
+  "hardness": 0.5,
+  "resistance": 0.7
+}
+```
+
+### Example 2: Undergarden Depthrock [Modded Type]
+```
+{
+  "id": "undergarden_depthrock",
+  "baseTexture": "undergarden:block/depthrock",
+  "suffix": "depthrock",
+  "fillerType": "undergarden:depthrock",
+  "localizedName": "Depthrock"
+}
+```
+
+***
+
+## Deposits:
+A couple of examples of deposit files for a Vanilla, a Sphere, and a Geode.
+
+### Example 1: Uranium [Vanilla Deposit]
+```
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [
+  ],
+  "registryName": "vanilla_overworld_uranium_ore_deposit",
+  "config": {
+    "material": "uranium",
+    "fillerTypes": [
+      "minecraft_sand",
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_granite"
+    ],
+    "chance": 10,
+    "size": 16,
+    "minYLevel": 60,
+    "maxYLevel": 128
+  }
+}
+```
+
+### Example 2: Galena [Sphere Deposit]
+```
+{
+  "type": "emendatusenigmatica:sphere_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [
+    "minecraft:crimson_forest"
+  ],
+  "registryName": "sphere_nether_galena_deposit",
+  "config": {
+    "blocks": [
+      {
+        "material": "lead",
+        "weight": 10
+      },
+      {
+        "tag": "#forge:ores/silver",
+        "weight": 3
+      }
+    ],
+    "fillerTypes": [
+      "minecraft_netherrack",
+      "minecraft_basalt",
+      "minecraft_blackstone"
+    ],
+    "chance": 10,
+    "radius": 6,
+    "minYLevel": 32,
+    "maxYLevel": 128
+  }
+}
+```
+
+### Example 3: Vanilla Metal in the Undergarden [Geode Deposit]
+```
+{
+  "type": "emendatusenigmatica:geode_deposit",
+  "dimension": "undergarden:undergarden",
+  "biomes": [
+  ],
+  "registryName": "geode_undergarden_vanilla_ore_deposit",
+  "config": {
+    "outerShellBlocks": [
+      {
+        "block": "minecraft:basalt",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:obsidian",
+        "weight": 3
+      }
+    ],
+    "innerShellBlocks": [
+      {
+        "block": "minecraft:blackstone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 3
+      }
+    ],
+    "innerBlocks": [
+      {
+        "block": "minecraft:iron_ore",
+        "weight": 10
+      },
+      {
+        "tag": "#forge:ores/copper",
+        "weight": 3
+      },
+      {
+        "material": "gold",
+        "weight": 3
+      }
+    ],
+    "fillBlocks": [
+      {
+        "block": "minecraft:air",
+        "weight": 10
+      }
+    ],
+    "fillerTypes": [
+      "undergarden_depthrock"
+    ],
+    "chance": 10,
+    "radius": 6,
+    "minYLevel": 32,
+    "maxYLevel": 128
+  }
+}
+```
