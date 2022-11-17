@@ -20,4 +20,12 @@ Based on the type of the deposit provided, one of the following modules should b
 
 ## Vanilla Deposit Config:
 _[All fields are Required]_
-- `"material"`:
+- `"material"` _[interchangeable with `block`]_: Determines the material that should be used for by this deposit for ore generation. This field takes the material `id` as a value.
+- `"block"` _[interchangeable with `material`]_: This field can be used instead of `material` if you wish to generate a specific block in the world instead of material ore. This field takes the Resource Location of a block as a value.
+- `fillerTypes`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
+- `"chance"`: Determines the chance per chunk of the feature.
+- `"size"`: Determines the size of the feature.
+- `"minYLevel"`: Determines the minimum Y level in which this feature can generate.
+- `"maxYLevel"`: Determines the maximum Y level in which this feature can generate.
+
+## Sphere Deposit Config:
