@@ -1,0 +1,16 @@
+# Strata:
+Note: EE does not come with any pre-configured strata, and therefore creation of materials should be completely done by the modpack developer from scratch.
+
+- First locate the `emendatusenigmatica\strata` config folder inside the root config folder.
+- Create a *.json file inside this folder for each strata you wish to add to the game.
+- Below you will find a more detailed break down of the Strata Data object, and a brief explanation of each data field.
+- An example of a complete strata file can be found here. [ADD EXAMPLES LINK]
+
+***
+
+## Strata Core module _[All fields are Required]_:
+- `"id"`: Used for all registry naming conventions, and should be a unique identifier for each strata. 
+- `"baseTexture"`: A Resource Location string of the strata type's texture.
+- `"suffix"`: Used for ore registry and data generation of that specific strata.
+- `"fillerType"`: Used to determine a list of Strata for each ore generation feature.
+- `"localizedName"`: Used for the generation of the lang (en_us) entries of the material.
