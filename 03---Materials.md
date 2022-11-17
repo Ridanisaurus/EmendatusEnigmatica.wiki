@@ -9,45 +9,46 @@
 
 ***
 
-## Material Core Data [All fields are Required]:
+## Material Core module [All fields are Required]:
 - `"id"`: Used for all registry naming conventions, and should be a unique identifier for each material.
 - `"source"`: Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
 - `"localizedName"`: Used for the generation of the lang (en_us) entries of the material.
 - `"processedTypes"`: A list object which contains a list of strings of supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). A complete list of supported Processed Types can be found here. [ADD LINK TO PROCESSED TYPES]
 
-## Material Properties Data:
+## Material Properties module:
 - `"materialType"` [Required]: Identifies whether the material is `metal`, `gem`, or `alloy` based.
 - `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold` `1: Stone` `2: Iron` `3: Diamond` `4: Netherite`
-- `"hasParticle"`: If set to `true`, the Ore of this material will have a particles, similar to how Redstone is to an extent.
-- `"isBurnable"`: If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fueld.
-- `"burnTime"`: Determines the efficiency of the Material as a burnable fuel. The default should be `1600` which is similar to Vanilla Coal, which can smelt/process 8 items.
+- `"hasParticles"`: If set to `true`, the Ore block of this material will have particles. You can set your particles color in the Material Color module.
+- `"isBurnable"`: If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fuel.
+- `"burnTime"`: Determines the efficiency of the Material as a burnable fuel. The default should be `1600` which is similar to Vanilla Coal, and can smelt 8 items.
 
-## Material Color Data [Hexadecimal value without the #]:
+## Material Color module [Hexadecimal value without #]:
 - `"fluidColor"`: Used to tint the Fluid and Fluid Bucket of the Material.
-- `"particlesColor"`: Used for the particle color of the Material Ores if `hasParticle` is set to true.
-- `"highlightColor", "baseColor", "shadeColor"`: Used to tint textures if no actual texture is provided through a Resource Pack.
+- `"particlesColor"`: Used for the particles color of the Material Ores if `hasParticles` is set to `true`.
+- `"materialColor"`: Used to tint textures if no actual texture is provided through a Resource Pack.
 
-## Material Compat Data:
+## Material Compat module:
 While EE comes with compat integration for many mod recipes, some recipes require additional information such as the secondary outputs of Thermal and Create. The below fields are used to determine these values.
 ### Create [Crushing]:
-Crushing recipe is generated when the Material contains `Ore and Crushed Ore` processed types.
+Crushing recipe is generated when the Material contains `ore` and `crushed_ore` processed types.
 - `"firstOutputCount"`: Determines the count of the item created for the 1st output.
 - `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
 - `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
 ### Create [Splashing]:
-Splashing recipe is generated when the Material contains `Crushed Ore and Nugget` processed types.
+Splashing recipe is generated when the Material contains `crushed_ore` and `nugget` processed types.
 - `"secondOutput"`: Determines the item created for the 2nd output.
 - `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
 - `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
 ### Thermal [Pulvering]:
-Pulverizer recipe is generated when the Material contains `Ingot and Dust` `Gem and Dust` `Ore and Dust` `Ore and Gem` processed types.
+Pulverizer recipe is generated when the Material contains `ingot` and `dust`, `gem` and `dust`, `ore` and `dust`, or `ore` and `gem` processed types.
 - `"firstOutputCount"`: Determines the count of the item created for the 1st output.
 - `"firstOutputChance"`: Determines the chance of the item created for the 1st output.
 - `"secondOutput"`: Determines the item created for the 2nd output.
 - `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
 - `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
 ### Thermal [Induction Smelting]:
-Splashing recipe is generated when the Material contains an `Dust and Ingot` `Ore and Ingot` `Ore and Gem` processed types. It also supports the creation of Alloy recipes based on the input of items in this section.
+Induction Smelter recipe is generated when the Material contains an `dust` and `ingot`, `ore` and `ingot`, `ore` and `gem` processed types.
+It also supports the creation of Alloy recipes based on the input of items in this section, and if the `materialType` is set to `alloy`.
 - `"firstOutputCount"`: Determines the count of the item created for the 1st output.
 - `"firstOutputChance"`: Determines the chance of the item created for the 1st output.
 - `"secondOutput"`: Determines the item created for the 2nd output.
@@ -62,13 +63,13 @@ Splashing recipe is generated when the Material contains an `Dust and Ingot` `Or
 - `"thirdInputCount"`: Determines the count of the item used for the 3rd input for an Alloy.
 
 ## List of Mod Compat:
-**Note:** If a mod you want is missing, you can either request it on Github, or create your own recipe through other means like KubeJS.
-- Ars Nouveau: Crushing Spell Recipes.
-- Blood Magic: Gravels, and Fragments.
-- Create: Crushed Ores and Recipes.
-- Mekanism: Slurries, Dirty Dusts, Crystals, Shards, and Clumps.
-- Occultism: Spirit Crushing Recipes.
-- Thermal: Recipes.
+**Note:** If a mod you want is missing, you can either request it on [Github](https://github.com/Ridanisaurus/EmendatusEnigmatica/issues), or create your own recipe through other means like KubeJS or Crafttweaker.
+- Ars Nouveau: Crushing Spell recipes.
+- Blood Magic: Ore 2x/3x recipes.
+- Create: Crushing and Washing recipes.
+- Mekanism: Ore 2x/3x/4x/5x recipes.
+- Occultism: Spirit Crushing recipes.
+- Thermal: Pulverizer and Induction Smelter recipes.
 
 ## List of Processed Types:
 - `storage_block`
