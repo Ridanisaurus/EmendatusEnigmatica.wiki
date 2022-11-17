@@ -1,11 +1,14 @@
 # Examples:
 
 ## Materials:
+A couple of examples of material files for a Modded Metal, a Vanilla Gem, and an Alloy.
+
+### Example 1: Aluminum [Modded Metal]
 ```
 {
-  "id": "felinium_jammies",
+  "id": "aluminum",
   "source": "modded",
-  "localizedName": "Felinium Jammies",
+  "localizedName": "Aluminum",
   "processedTypes": [
     "ore",
     "storage_block",
@@ -28,15 +31,11 @@
   ],
   "properties": {
     "materialType": "metal",
-    "harvestLevel": 1,
-    "hasParticles": true,
-    "isBurnable": true,
-    "burnTime": 3600
+    "harvestLevel": 2
   },
   "colors": {
-    "fluidColor": "0099ff",
-    "particlesColor": "0099ff",
-    "materialColor": "0099ff"
+    "fluidColor": "c5dbed",
+    "materialColor": "c5dbed"
   },
   "compat": {
     "create": {
@@ -65,6 +64,72 @@
         "secondOutput": "minecraft:gold_ingot",
         "secondOutputCount": 1,
         "secondOutputChance": 0.15
+      }
+    }
+  }
+}
+```
+
+### Example 2: Lapis Lazuli [Vanilla Gem]
+```
+{
+  "id": "lapis",
+  "source": "vanilla",
+  "localizedName": "Lapis Lazuli",
+  "removeDefaultOre": true,
+  "processedTypes": [
+    "ore",
+    "dust",
+    "plate",
+    "gear",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 1
+  },
+  "oreDrop": {
+    "drop": "minecraft:lapis_lazuli",
+    "min": 4,
+    "max": 9
+  }
+}
+```
+
+### Example 3: Brass [Alloy]
+```
+{
+  "id": "brass",
+  "source": "modded",
+  "localizedName": "Brass",
+  "processedTypes": [
+    "storage_block",
+    "ingot",
+    "nugget",
+    "dust",
+    "plate",
+    "gear",
+    "rod",
+    "fluid"
+  ],
+  "properties": {
+  "materialType": "alloy",
+  "harvestLevel": 2
+},
+  "colors": {
+    "fluidColor": "b5a642",
+    "materialColor": "b5a642"
+  },
+  "compat": {
+    "thermal": {
+      "induction": {
+        "firstInput": "minecraft:iron_ingot",
+        "firstInputCount": 3,
+        "secondInput": "minecraft:apple",
+        "secondInputCount": 5,
+        "thirdInput": "minecraft:gold_nugget",
+        "thirdInputCount": 2,
+        "firstOutputCount": 10
       }
     }
   }
