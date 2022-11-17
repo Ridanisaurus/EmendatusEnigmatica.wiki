@@ -1,24 +1,22 @@
 # Materials:
 **Note:** EE does not come with any pre-configured materials, and therefore creation of materials should be completely done by the modpack developer from scratch.
 
-- First locate the `emendatusenigmatica\material` config folder inside the main config folder.
-- Create a .json file inside this folder for each material you wish to add to the game.
-- Below, you will find a more detailed break down each Material Data object and explain what is necessary and what isn't.
-- All related Data Generation will be done by the mod the next time you run your game. However, while EE is capable of creating a tint-based textures for your material types, you can provide your own textures through a Resource Pack should you like to have a more refined looking textures.
-- I've created a set of textures for all Vanilla and most Modded materials to be used if needed, and it can be accessed [HERE].
-- Should you require any additional information, please visit our Discord. 
-
+- First locate the `emendatusenigmatica\material` config folder inside the root config folder.
+- Create a *.json file inside this folder for each material you wish to add to the game.
+- Below you will find a more detailed break down of each Material Data object, what is required for each material, and a brief explanation of what each module and data fields.
+- All Data Generation will be done by the mod the next time you run your game. 
+- The mod is capable of creating a tint-based textures for your materials. However, should you prefer a more artistic option, you can provide your own textures through a custom Resource Pack. For more information on how to setup your own EE Resource Pack, and for a set of available textures and templates click here [ADD RESOURCES LINK]
 
 ***
 
-## Material Core Data [Required]:
+## Material Core Data [All fields are Required]:
 - `"id"`: Used for all registry naming conventions, and should be a unique identifier for each material.
-- `"source"`: Identifies whether the material added is `vanilla`, `modded`, or `alloy` which affects recipes, and other data generation.
-- `"localizedName"`: Needed for the generation of the lang (en_us) entries of the materials.
-- `"processedType"`: A list object which contains a list of strings of any supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). For a complete list of supported Processed Types, please [CLICK HERE].
+- `"source"`: Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
+- `"localizedName"`: Used for the generation of the lang (en_us) entries of the material.
+- `"processedTypes"`: A list object which contains a list of strings of supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). A complete list of supported Processed Types can be found here. [ADD LINK TO PROCESSED TYPES]
 
 ## Material Properties Data:
-- `"oreBlockType"`: If the material is not an Alloy, this field should be defined to determine whether the material is `metal` or `gem` based.
+- `"materialType"` [Required]: Identifies whether the material is `metal`, `gem`, or `alloy` based.
 - `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold` `1: Stone` `2: Iron` `3: Diamond` `4: Netherite`
 - `"hasParticle"`: If set to `true`, the Ore of this material will have a particles, similar to how Redstone is to an extent.
 - `"isBurnable"`: If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fueld.
