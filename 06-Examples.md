@@ -1,7 +1,8 @@
 # Examples:
 
 ## Materials:
-```{
+```
+{
   "id": "felinium_jammies",
   "source": "modded",
   "localizedName": "Felinium Jammies",
@@ -68,3 +69,4 @@
     }
   }
 }
+```
