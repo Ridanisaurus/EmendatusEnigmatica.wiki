@@ -1,11 +1,23 @@
 # Deposits:
 **Note:** EE does not come with any pre-configured deposits, and therefore creation of materials should be completely done by the modpack developer from scratch.
 
-- First locate the `emendatusenigmatica\material` config folder inside the root config folder.
-- Create a *.json file inside this folder for each material you wish to add to the game.
-- Below you will find a more detailed break down of each Material Data object, what is required for each material, and a brief explanation of each module and data field.
-- All Data Generation will be done by the mod the next time you run your game. 
-- The mod is capable of creating a tint-based textures for your materials. However, should you prefer a more artistic option, you can provide your own textures through a custom Resource Pack. For more information on how to setup your own EE Resource Pack, and for a set of available textures and texture templates click here [ADD RESOURCES LINK]
-- An example of a complete material file can be found here. [ADD EXAMPLES LINK]
+- First locate the `emendatusenigmatica\deposit` config folder inside the root config folder.
+- Create a *.json file inside this folder for each deposit you wish to add to the game.
+- You can create multiple deposits for the same material to have different generation options.
+- Below you will find a more detailed break down of each Deposit Data object, what is required for each deposit, and a brief explanation of each module and data field.
+- An example of a complete deposit file can be found here. [ADD EXAMPLES LINK]
 
 ***
+
+## Deposit Core module:
+_[All fields are Required]_
+- `"type"`: Determines the type of the deposit. At the moment, there are 3 available deposit types `"emendatusenigmatica:vanilla_deposit"`, `"emendatusenigmatica:sphere_deposit"`, and `"emendatusenigmatica:geode_deposit"`, with more deposits planned for future updates.
+- `"dimension"`: Identifies in which dimension should this deposit generation take effect.
+- `"biomes"`: A list object which contains a list of strings of which biomes (both vanilla, and modded) should this deposit generation occur.
+- `"registryName"`: Used for registry of the ore generation features, and should be a unique identifier for each deposit.
+
+Based on the type of the deposit provided, one of the following modules should be used.
+
+## Vanilla Deposit Config:
+_[All fields are Required]_
+- `"material"`:
