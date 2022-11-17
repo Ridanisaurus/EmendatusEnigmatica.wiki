@@ -63,7 +63,7 @@ It also supports the creation of Alloy recipes based on the input of items in th
 - `"thirdInputCount"`: Determines the count of the item used for the 3rd input for an Alloy.
 
 ## List of Mod Compat:
-**Note:** If a mod you want is missing, you can either request it on [Github](https://github.com/Ridanisaurus/EmendatusEnigmatica/issues), or create your own recipe through other means like KubeJS or Crafttweaker.
+**Note:** If a mod you want is missing, you can either request it on [Github](https://github.com/Ridanisaurus/EmendatusEnigmatica/issues), or create your own recipe through other means like [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs) for example.
 - Ars Nouveau: Crushing Spell recipes.
 - Blood Magic: Ore 2x/3x recipes.
 - Create: Crushing and Washing recipes.
