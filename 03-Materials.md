@@ -3,50 +3,50 @@
 
 - First locate the `emendatusenigmatica\material` config folder inside the root config folder.
 - Create a *.json file inside this folder for each material you wish to add to the game.
-- Below you will find a more detailed break down of each Material Data object, what is required for each material, and a brief explanation of what each module and data fields.
+- Below you will find a more detailed break down of each Material Data object, what is required for each material, and a brief explanation of each module and data fields.
 - All Data Generation will be done by the mod the next time you run your game. 
 - The mod is capable of creating a tint-based textures for your materials. However, should you prefer a more artistic option, you can provide your own textures through a custom Resource Pack. For more information on how to setup your own EE Resource Pack, and for a set of available textures and templates click here [ADD RESOURCES LINK]
 
 ***
 
-## Material Core module [All fields are Required]:
+## Material Core module _[All fields are Required]_:
 - `"id"`: Used for all registry naming conventions, and should be a unique identifier for each material.
 - `"source"`: Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
 - `"localizedName"`: Used for the generation of the lang (en_us) entries of the material.
 - `"processedTypes"`: A list object which contains a list of strings of supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). A complete list of supported Processed Types can be found here. [ADD LINK TO PROCESSED TYPES]
 
 ## Material Properties module:
-- `"materialType"` [Required]: Identifies whether the material is `metal`, `gem`, or `alloy` based.
+- `"materialType"` _[Required]_: Identifies whether the material is `metal`, `gem`, or `alloy` based.
 - `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold` `1: Stone` `2: Iron` `3: Diamond` `4: Netherite`
 - `"hasParticles"`: If set to `true`, the Ore block of this material will have particles. You can set your particles color in the Material Color module.
 - `"isBurnable"`: If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fuel.
 - `"burnTime"`: Determines the efficiency of the Material as a burnable fuel. The default should be `1600` which is similar to Vanilla Coal, and can smelt 8 items.
 
-## Material Color module [Hexadecimal value without #]:
+## Material Color module _[Hexadecimal value without #]_:
 - `"fluidColor"`: Used to tint the Fluid and Fluid Bucket of the Material.
 - `"particlesColor"`: Used for the particles color of the Material Ores if `hasParticles` is set to `true`.
 - `"materialColor"`: Used to tint textures if no actual texture is provided through a Resource Pack.
 
 ## Material Compat module:
 While EE comes with compat integration for many mod recipes, some recipes require additional information such as the secondary outputs of Thermal and Create. The below fields are used to determine these values.
-### Create [Crushing]:
+### Create _[Crushing]_:
 Crushing recipe is generated when the Material contains `ore` and `crushed_ore` processed types.
 - `"firstOutputCount"`: Determines the count of the item created for the 1st output.
 - `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
 - `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
-### Create [Splashing]:
+### Create _[Splashing]_:
 Splashing recipe is generated when the Material contains `crushed_ore` and `nugget` processed types.
 - `"secondOutput"`: Determines the item created for the 2nd output.
 - `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
 - `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
-### Thermal [Pulvering]:
+### Thermal _[Pulvering]_:
 Pulverizer recipe is generated when the Material contains `ingot` and `dust`, `gem` and `dust`, `ore` and `dust`, or `ore` and `gem` processed types.
 - `"firstOutputCount"`: Determines the count of the item created for the 1st output.
 - `"firstOutputChance"`: Determines the chance of the item created for the 1st output.
 - `"secondOutput"`: Determines the item created for the 2nd output.
 - `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
 - `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
-### Thermal [Induction Smelting]:
+### Thermal _[Induction Smelting]_:
 Induction Smelter recipe is generated when the Material contains an `dust` and `ingot`, `ore` and `ingot`, `ore` and `gem` processed types.
 It also supports the creation of Alloy recipes based on the input of items in this section, and if the `materialType` is set to `alloy`.
 - `"firstOutputCount"`: Determines the count of the item created for the 1st output.
