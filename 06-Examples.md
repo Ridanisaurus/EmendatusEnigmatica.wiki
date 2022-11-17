@@ -1,0 +1,70 @@
+# Examples:
+
+## Materials:
+```{
+  "id": "felinium_jammies",
+  "source": "modded",
+  "localizedName": "Felinium Jammies",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "gear",
+    "rod",
+    "fluid",
+    "slurry",
+    "crystal",
+    "shard",
+    "clump",
+    "dirty_dust",
+    "fragment",
+    "gravel",
+    "crushed_ore"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 1,
+    "hasParticles": true,
+    "isBurnable": true,
+    "burnTime": 3600
+  },
+  "colors": {
+    "fluidColor": "0099ff",
+    "particlesColor": "0099ff",
+    "materialColor": "0099ff"
+  },
+  "compat": {
+    "create": {
+      "crushing": {
+        "firstOutputCount": 10,
+        "secondOutputCount": 15,
+        "secondOutputChance": 0.35
+      },
+      "splashing": {
+        "secondOutput": "minecraft:apple",
+        "secondOutputCount": 15,
+        "secondOutputChance": 0.35
+      }
+    },
+    "thermal": {
+      "pulverizer": {
+        "firstOutputCount": 10,
+        "firstOutputChance": 0.6,
+        "secondOutput": "minecraft:apple",
+        "secondOutputCount": 1,
+        "secondOutputChance": 0.20
+      },
+      "induction": {
+        "firstOutputCount": 1,
+        "firstOutputChance": 0.5,
+        "secondOutput": "minecraft:gold_ingot",
+        "secondOutputCount": 1,
+        "secondOutputChance": 0.15
+      }
+    }
+  }
+}```
