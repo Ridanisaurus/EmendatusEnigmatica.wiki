@@ -15,6 +15,7 @@
 - `"source"`: Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
 - `"localizedName"`: Used for the generation of the lang (en_us) entries of the material.
 - `"processedTypes"`: A list object which contains a list of strings of supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). A complete list of supported Processed Types can be found here. [ADD LINK TO PROCESSED TYPES]
+- `"disableDefaultOre"`: This field affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials.
 
 ## Material Properties module:
 - `"materialType"` _[Required]_: Identifies whether the material is `metal`, `gem`, or `alloy` based.
