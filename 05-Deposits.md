@@ -22,7 +22,7 @@ Based on the type of the deposit provided, one of the following modules should b
 _[All fields are Required]_
 - `"material"` _[interchangeable with `block`]_: Determines the material that should be used for by this deposit for ore generation. This field takes the material `id` as a value.
 - `"block"` _[interchangeable with `material`]_: This field can be used instead of `material` if you wish to generate a specific block in the world instead of material ore. This field takes the Resource Location of a block as a value.
-- `fillerTypes`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
+- `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 - `"chance"`: Determines the chance per chunk of the feature.
 - `"size"`: Determines the size of the feature.
 - `"minYLevel"`: Determines the minimum Y level in which this feature can generate.
@@ -31,10 +31,11 @@ _[All fields are Required]_
 ## Sphere Deposit Config module:
 _[All fields are Required]_
 - `"blocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Sphere deposit can have an unlimited number of `blocks` objects.
-1. `material` This field takes the material `id` as a value.
-2. `block` This field takes the Resource Location of a block as a value.
-3. `tag` This field takes a forge tag string as a value. (i.e. `"#forge:ores/aluminum"`)
-- `fillerTypes`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
+1. `"material"` This field takes the material `id` as a value.
+2. `"block"` This field takes the Resource Location of a block as a value.
+3. `"tag"` This field takes a forge tag string as a value. (i.e. `"#forge:ores/aluminum"`)
+4. `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
+- `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 - `"chance"`: Determines the chance per chunk of the feature.
 - `"radius"`: Determines the radius of the sphere feature.
 - `"minYLevel"`: Determines the minimum Y level in which this feature can generate.
@@ -42,11 +43,15 @@ _[All fields are Required]_
 
 ## Geode Deposit Config module:
 _[All fields are Required]_
-- `"blocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Sphere deposit can have an unlimited number of `blocks` objects.
-* `material` This field takes the material `id` as a value.
-* `block` This field takes the Resource Location of a block as a value.
-* `tag` This field takes a forge tag string as a value. (i.e. `"#forge:ores/aluminum"`)
-- `fillerTypes`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
+- `"outerShellBlocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Geode deposit can have an unlimited number of `outerShellBlocks` objects.
+- `"innerShellBlocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Geode deposit can have an unlimited number of `innerShellBlocks` objects.
+- `"innerBlocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Geode deposit can have an unlimited number of `innerBlocks` objects.
+- `"fillBlocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Geode deposit can have an unlimited number of `fillBlocks` objects. To generate a hollow geode, `fillBlocks` can be set to `"minecraft:air"`.
+   1. `"material"` This field takes the material `id` as a value.
+   2. `"block"` This field takes the Resource Location of a block as a value.
+   3. `"tag"` This field takes a forge tag string as a value. (i.e. `"#forge:ores/aluminum"`)
+   4. `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
+- `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 - `"chance"`: Determines the chance per chunk of the feature.
 - `"radius"`: Determines the radius of the sphere feature.
 - `"minYLevel"`: Determines the minimum Y level in which this feature can generate.
