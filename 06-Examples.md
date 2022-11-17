@@ -211,7 +211,7 @@ A couple of examples of deposit files for a Vanilla, a Sphere, and a Geode.
         "weight": 10
       },
       {
-        "tag": "#forge:ores/silver",
+        "tag": "forge:ores/silver",
         "weight": 3
       }
     ],
@@ -263,7 +263,7 @@ A couple of examples of deposit files for a Vanilla, a Sphere, and a Geode.
         "weight": 10
       },
       {
-        "tag": "#forge:ores/copper",
+        "tag": "forge:ores/copper",
         "weight": 3
       },
       {
