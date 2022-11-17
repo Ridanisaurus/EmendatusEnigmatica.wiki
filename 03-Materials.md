@@ -10,7 +10,8 @@
 
 ***
 
-## Material Core module _[All fields are Required]_:
+## Material Core module:
+ _[All fields are Required]_
 - `"id"`: Used for all registry naming conventions, and should be a unique identifier for each material.
 - `"source"`: Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
 - `"localizedName"`: Used for the generation of the lang (en_us) entries of the material.
@@ -24,12 +25,14 @@
 - `"isBurnable"`: If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fuel.
 - `"burnTime"`: Determines the efficiency of the Material as a burnable fuel. The default should be `1600` which is similar to Vanilla Coal, and can smelt 8 items.
 
-## Material Ore Drop module _[Required if a material is `gem` based, and has `ore` as a Processed Type]_:
+## Material Ore Drop module:
+_[Required if a material is `gem` based, and has `ore` as a Processed Type]_
 - `"drop"`: If the material has no `gem` as a processed type (i.e. Diamond Vanilla Material), this field can be used to determine the dropped item. In this example it should be `"drop": "minecraft:diamond"`.
 - `"min"`: Determines the minimum number of drops when mining the ore.
 - `"max"`: Determines the maximum number of drops when mining the ore.
 
-## Material Color module _[Hexadecimal value without #]_:
+## Material Color module:
+_[All colors should be Hexadecimal value without #]_
 - `"fluidColor"`: Used to tint the Fluid and Fluid Bucket of the Material.
 - `"particlesColor"`: Used for the particles color of the Material Ores if `hasParticles` is set to `true`.
 - `"materialColor"`: Used to tint textures if no actual texture is provided through a Resource Pack.
