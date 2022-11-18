@@ -4,7 +4,7 @@ To create a new material:
 - Locate the `emendatusenigmatica\material` config folder inside the root config folder.
 - Create a *.json file inside this folder for each material you wish to add to the game.
 
-The file you have just created represents a Material Data Object
+The file you have just created represents a Material Data Object.
 Below you will find a more detailed break down of a Material Data Object showing what is required for each material and giving a brief explanation of each module and data field. All Data Generation will be done by the mod the next time you run your game.  
 An example of a complete material file can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Examples).
 
