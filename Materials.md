@@ -1,4 +1,3 @@
-# Materials:
 EE does not come with any pre-configured materials. Therefore creation of any materials will need to be done entirely by the modpack developer.
 
 To create a new material:
