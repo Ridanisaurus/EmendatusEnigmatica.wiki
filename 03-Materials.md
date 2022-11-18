@@ -17,11 +17,11 @@ An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 
 ## Material Core module:
  _[All fields are Required]_
-- `"id" [String]`: Used for all registry naming conventions, and should be a unique identifier for each material.
-- `"source" [String]`: Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
-- `"localizedName" [String]`: Used for the generation of the lang (en_us) entries of the material.
-- `"processedTypes" [List]`: A list object which contains a list of strings of supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). A complete list of supported Processed Types can be found here. [ADD LINK TO PROCESSED TYPES]
-- `"disableDefaultOre" [Boolean]`: This field affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials.
+- `"id" _[String]_`: Used for all registry naming conventions, and should be a unique identifier for each material.
+- `"source" _[String]_`: Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
+- `"localizedName" _[String]_`: Used for the generation of the lang (en_us) entries of the material.
+- `"processedTypes" _[List]_`: A list object which contains a list of strings of supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). A complete list of supported Processed Types can be found here. [ADD LINK TO PROCESSED TYPES]
+- `"disableDefaultOre" _[Boolean]_`: This field affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials.
 
 ## Material Properties module:
 - `"materialType"` _[Required]_: Identifies whether the material is `metal`, `gem`, or `alloy` based.
