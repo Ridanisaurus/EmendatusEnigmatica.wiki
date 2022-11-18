@@ -85,32 +85,92 @@ Based on the type of the deposit provided, one of the following modules should b
 
 > A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Sphere deposit can have an unlimited number of `blocks` objects.
 >
-> `"material"` This field takes the material `id` as a value.
-> `"block"` This field takes the Resource Location of a block as a value.
-> `"tag"` This field takes a forge tag string as a value. (i.e. `"forge:ores/aluminum"`)
-> `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
+> - `"material"` This field takes the material `id` as a value.
+> - `"block"` This field takes the Resource Location of a block as a value.
+> - `"tag"` This field takes a forge tag string as a value. (i.e. `"forge:ores/aluminum"`)
+> - `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
 >
 > <sup>example: `"blocks": [{"material": "iron", "weight": 10}, {"tag": "forge:ores/gold", "weight": 3}, {"block": "minecraft:diamond_block", "weight": 1}]`</sup>
 
-- `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
-- `"chance"`: Determines the chance per chunk of the feature.
-- `"radius"`: Determines the radius of the sphere feature.
-- `"minYLevel"`: Determines the minimum Y level in which this feature can generate.
-- `"maxYLevel"`: Determines the maximum Y level in which this feature can generate.
+`"fillerTypes": ["string"]` - _[* Required]_
+
+> A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
+>
+> <sup>example: `"fillerTypes": ["minecraft_stone", "minecraft_granite", "minecraft_deepslate"]`</sup>
+
+`"chance": integer` - _[* Required]_
+
+> Determines the chance per chunk of the feature.
+>
+> <sup>example: `"chance": 10`</sup>
+
+`"radius": integer` - _[* Required]_
+
+> Determines the radius of the sphere feature.
+>
+> <sup>example: `"radius": 6`</sup>
+
+`"minYLevel": integer` - _[* Required]_
+
+> Determines the minimum Y level in which this feature can generate.
+>
+> <sup>example: `"minYLevel": 24`</sup>
+
+`"maxYLevel": integer` - _[* Required]_
+
+> Determines the maximum Y level in which this feature can generate.
+>
+> <sup>example: `"maxYLevel": 128`</sup>
 
 ## Geode Deposit Config module:
-_[All fields are Required]_
-- `"outerShellBlocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Geode deposit can have an unlimited number of `outerShellBlocks` objects.
-- `"innerShellBlocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Geode deposit can have an unlimited number of `innerShellBlocks` objects.
-- `"innerBlocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Geode deposit can have an unlimited number of `innerBlocks` objects.
-- `"fillBlocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Geode deposit can have an unlimited number of `fillBlocks` objects. To generate a hollow geode, `fillBlocks` can be set to `"minecraft:air"`.
-- _object data:_
-   1. `"material"` This field takes the material `id` as a value.
-   2. `"block"` This field takes the Resource Location of a block as a value.
-   3. `"tag"` This field takes a forge tag string as a value. (i.e. `"forge:ores/aluminum"`)
-   4. `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
-- `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
-- `"chance"`: Determines the chance per chunk of the feature.
-- `"radius"`: Determines the radius of the sphere feature.
-- `"minYLevel"`: Determines the minimum Y level in which this feature can generate.
-- `"maxYLevel"`: Determines the maximum Y level in which this feature can generate.
+
+`"outerShellBlocks": [{objects}]`, `"innerShellBlocks": [{objects}]`, `"innerBlocks": [{objects}]`, and `"fillBlocks": [{objects}]`  - _[* Required]_
+
+> A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A geode deposit can have an unlimited number of `blocks` objects.
+>
+> To generate a hollow geode, `fillBlocks` can be set to `"minecraft:air"`
+>
+> - `"material"` This field takes the material `id` as a value.
+> - `"block"` This field takes the Resource Location of a block as a value.
+> - `"tag"` This field takes a forge tag string as a value. (i.e. `"forge:ores/aluminum"`)
+> - `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
+>
+> <sup>example:</sup>
+>
+> <sup>`"outerShellBlocks": [{"material": "iron", "weight": 10}, {"tag": "forge:ores/gold", "weight": 3}]`</sup>
+>
+> <sup>`"innerShellBlocks": [{"material": "iridium", "weight": 5}, {"block": "minecraft:redstone_block", "weight": 2}]`</sup>
+>
+> <sup>`"innerBlocks": [{"tag": "forge:storage_blocks/raw_uranium", "weight": 7}, {"material": "sulfur", "weight": 3}]`</sup>
+>
+> <sup>`"fillBlocks": [{"block": "minecraft:air", "weight": 10}]`</sup>locks": [{"block": "minecraft:air", "weight": 10}] 
+
+`"fillerTypes": ["string"]` - _[* Required]_
+
+> A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
+>
+> <sup>example: `"fillerTypes": ["minecraft_stone", "minecraft_granite", "minecraft_deepslate"]`</sup>
+
+`"chance": integer` - _[* Required]_
+
+> Determines the chance per chunk of the feature.
+>
+> <sup>example: `"chance": 10`</sup>
+
+`"radius": integer` - _[* Required]_
+
+> Determines the radius of the geode feature.
+>
+> <sup>example: `"radius": 6`</sup>
+
+`"minYLevel": integer` - _[* Required]_
+
+> Determines the minimum Y level in which this feature can generate.
+>
+> <sup>example: `"minYLevel": 24`</sup>
+
+`"maxYLevel": integer` - _[* Required]_
+
+> Determines the maximum Y level in which this feature can generate.
+>
+> <sup>example: `"maxYLevel": 128`</sup>
