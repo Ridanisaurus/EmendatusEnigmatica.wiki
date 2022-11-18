@@ -34,7 +34,7 @@ _[All fields are Required]_
 - _object data:_
    1. `"material"` This field takes the material `id` as a value.
    2. `"block"` This field takes the Resource Location of a block as a value.
-   3. `"tag"` This field takes a forge tag string as a value. (i.e. `"#forge:ores/aluminum"`)
+   3. `"tag"` This field takes a forge tag string as a value. (i.e. `"forge:ores/aluminum"`)
    4. `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
 - `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 - `"chance"`: Determines the chance per chunk of the feature.
@@ -51,7 +51,7 @@ _[All fields are Required]_
 - _object data:_
    1. `"material"` This field takes the material `id` as a value.
    2. `"block"` This field takes the Resource Location of a block as a value.
-   3. `"tag"` This field takes a forge tag string as a value. (i.e. `"#forge:ores/aluminum"`)
+   3. `"tag"` This field takes a forge tag string as a value. (i.e. `"forge:ores/aluminum"`)
    4. `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
 - `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 - `"chance"`: Determines the chance per chunk of the feature.
