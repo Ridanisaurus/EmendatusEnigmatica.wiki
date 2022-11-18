@@ -12,7 +12,8 @@ Note: EE does not come with any pre-configured strata, and therefore creation of
 
 `"id": "string"` - _[* Required]_
 
-> Used for all registry naming conventions, and should be a unique identifier for each strata. 
+> Used for all registry naming conventions, and should be a unique identifier for each strata.
+> example: `"id": "stone"`
 
 `"baseTexture": "string"` - _[* Required]_
 
