@@ -1,4 +1,3 @@
-# Strata:
 Note: EE does not come with any pre-configured strata, and therefore creation of materials should be completely done by the modpack developer from scratch.
 
 - First locate the `emendatusenigmatica\strata` config folder inside the root config folder.
