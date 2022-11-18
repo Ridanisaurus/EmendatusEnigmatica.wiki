@@ -1,5 +1,5 @@
 # Materials:
-**Note:** EE does not come with any pre-configured materials. Therefore creation of any materials will need to be done entirely by the modpack developer.
+EE does not come with any pre-configured materials. Therefore creation of any materials will need to be done entirely by the modpack developer.
 
 To create a new material:
 - Locate the `emendatusenigmatica\material` config folder inside the root config folder.
@@ -9,7 +9,7 @@ The file you have just created represents a Material Data Object
 Below you will find a more detailed break down of a Material Data Object showing what is required for each material and giving a brief explanation of each module and data field. All Data Generation will be done by the mod the next time you run your game.  
 An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 
-- The mod is capable of creating tint-based textures for your materials, however should you prefer a more artistic option you can provide your own textures through a custom Resource Pack. More information on how to setup your own EE Resource Pack and a set of available textures and texture templates are available here [ADD RESOURCES LINK]
+**Note:** The mod is capable of using the material color data in this file to create tint-based textures for your materials, however should you prefer a more artistic option you can provide your own textures through a custom Resource Pack. More information on how to setup your own EE Resource Pack and a set of available textures and texture templates are available here [ADD RESOURCES LINK].  If no texture is provided via a resource pack the mod will automatically generate textures the next time the game is run.
 
 ***
 
