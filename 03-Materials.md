@@ -1,7 +1,8 @@
 # Materials:
 **Note:** EE does not come with any pre-configured materials. Therefore creation of any materials will need to be done entirely by the modpack developer.
 
-- First locate the `emendatusenigmatica\material` config folder inside the root config folder.
+To create a new material:
+- Locate the `emendatusenigmatica\material` config folder inside the root config folder.
 - Create a *.json file inside this folder for each material you wish to add to the game.
 
 Below you will find a more detailed break down of a Material Data object showing what is required for each material and giving a brief explanation of each module and data field. All Data Generation will be done by the mod the next time you run your game. 
