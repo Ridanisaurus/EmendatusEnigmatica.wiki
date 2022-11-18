@@ -269,7 +269,7 @@ The creation of Alloy induction recipes is also supported, and it is based on th
 >
 > <sup>example: `"thirdInputCount": 2`</sup>
 
-## List of Mod Compat:
+## List of currently available Mod Compat:
 **Note:** If a mod you want is missing, you can either request it on [Github](https://github.com/Ridanisaurus/EmendatusEnigmatica/issues), or create your own recipe through other means like [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs) for example.
 - Ars Nouveau: Crushing Spell recipes.
 - Blood Magic: Ore 2x/3x recipes.
@@ -278,23 +278,23 @@ The creation of Alloy induction recipes is also supported, and it is based on th
 - Occultism: Spirit Crushing recipes.
 - Thermal: Pulverizer and Induction Smelter recipes.
 
-## List of Processed Types:
-- `storage_block`
-- `ingot`
-- `gem`
-- `ore`
-- `raw`
-- `nugget`
-- `dust`
-- `plate`
-- `gear`
-- `rod`
-- `fluid`
-- `slurry`
-- `crystal`
-- `shard`
-- `clump`
-- `dirty_dust`
-- `fragment`
-- `gravel`
-- `crushed_ore`
+## List of currently available Processed Types:
+`storage_block`
+`ingot`
+`gem`
+`ore`
+`raw`
+`nugget`
+`dust`
+`plate`
+`gear`
+`rod`
+`fluid`
+`slurry`
+`crystal`
+`shard`
+`clump`
+`dirty_dust`
+`fragment`
+`gravel`
+`crushed_ore`
