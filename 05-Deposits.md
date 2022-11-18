@@ -143,7 +143,7 @@ Based on the type of the deposit provided, one of the following modules should b
 >
 > <sup>`"innerBlocks": [{"tag": "forge:storage_blocks/raw_uranium", "weight": 7}, {"material": "sulfur", "weight": 3}]`</sup>
 >
-> <sup>`"fillBlocks": [{"block": "minecraft:air", "weight": 10}]`</sup>locks": [{"block": "minecraft:air", "weight": 10}] 
+> <sup>`"fillBlocks": [{"block": "minecraft:air", "weight": 10}]`</sup>
 
 `"fillerTypes": ["string"]` - _[* Required]_
 
