@@ -81,6 +81,12 @@ An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 
 ## Material Ore Drop module:
 _[Required if a material is `gem` based, and has `ore` as a Processed Type]_
+`"drop": "string"`
+
+> If the material has no `gem` as a processed type, but it is a `gem` material type, this field can be used to determine the dropped item.
+>
+> <sup>example: `"drop": ""`</sup>
+
 - `"drop"`: If the material has no `gem` as a processed type (i.e. Diamond Vanilla Material), this field can be used to determine the dropped item. In this example it should be `"drop": "minecraft:diamond"`.
 - `"min"`: Determines the minimum number of drops when mining the ore.
 - `"max"`: Determines the maximum number of drops when mining the ore.
