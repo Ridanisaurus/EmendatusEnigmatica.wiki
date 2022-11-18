@@ -80,22 +80,46 @@ An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 > <sup>example: `"burnTime": 3600`</sup>
 
 ## Material Ore Drop module:
-_[Required if a material is `gem` based, and has `ore` as a Processed Type]_
+_[Required if the Material Type is set to `gem`, and has `ore` as a Processed Type]_
+
 `"drop": "string"`
 
 > If the material has no `gem` as a processed type, but it is a `gem` material type, this field can be used to determine the dropped item.
 >
-> <sup>example: `"drop": ""`</sup>
+> <sup>example: `"drop": "minecraft:lapis_lazuli"`</sup>
 
-- `"drop"`: If the material has no `gem` as a processed type (i.e. Diamond Vanilla Material), this field can be used to determine the dropped item. In this example it should be `"drop": "minecraft:diamond"`.
-- `"min"`: Determines the minimum number of drops when mining the ore.
-- `"max"`: Determines the maximum number of drops when mining the ore.
+`"min": integer`
+
+> Determines the minimum number of drops when mining the ore.
+>
+> <sup>example: `"min": 4`</sup>
+
+`"max": integer`
+
+> Determines the maximum number of drops when mining the ore.
+>
+> <sup>example: `"max": 9`</sup>
 
 ## Material Color module:
 _[All colors should be Hexadecimal value without #]_
-- `"fluidColor"`: Used to tint the Fluid and Fluid Bucket of the Material.
-- `"particlesColor"`: Used for the particles color of the Material Ores if `hasParticles` is set to `true`.
-- `"materialColor"`: Used to tint textures if no actual texture is provided through a Resource Pack.
+
+`"fluidColor": "string"`
+
+> Used to tint the Fluid and Fluid Bucket of the Material.
+>
+> <sup>example: `"fluidColor": "0099ff"`</sup>
+
+`"particlesColor": "string"`
+
+> Used for the particles color of the Material Ores if `hasParticles` is set to `true`.
+>
+> <sup>example: `"particlesColor": "c5dbed"`</sup>
+
+`"materialColor": "string"`
+
+> Used to tint textures if no actual texture is provided through a Resource Pack.
+>
+> <sup>example: `"materialColor": "b5a642"`</sup>
 
 ## Material Compat module:
 While EE comes with compat integration for many mod recipes, some recipes require additional information such as the secondary outputs of Thermal and Create. The below fields are used to determine these values.
