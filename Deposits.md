@@ -4,7 +4,7 @@
 - Create a *.json file inside this folder for each deposit you wish to add to the game.
 - You can create multiple deposits for the same material to have different generation options.
 - Below you will find a more detailed break down of each Deposit Data object, what is required for each deposit, and a brief explanation of each module and data field.
-- An example of a complete deposit file can be found here. [ADD EXAMPLES LINK]
+- An example of a complete deposit file can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Examples).
 
 ***
 
