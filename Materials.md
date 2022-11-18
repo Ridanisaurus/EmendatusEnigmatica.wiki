@@ -18,7 +18,7 @@ An example of a complete material file can be found [here](https://github.com/Ri
  
 `"id": "string"` - _[* Required]_
 
-> Used for all registry naming conventions, and should be a unique identifier for each material.
+> Used for all registry naming conventions, note: this must be a unique identifier for each material.
 >
 > <sup>example: `"id": "iridium"`</sup>
 
