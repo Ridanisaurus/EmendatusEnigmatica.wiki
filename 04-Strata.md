@@ -22,7 +22,7 @@ A Resource Location string of the strata type's texture.
 
 Used for ore registry and data generation of that specific strata.
 
-> "fillerType": [ "list" ] - _[* Required]_
+> "fillerType": [ "list of strings" ] - _[* Required]_
 
 Used to determine a list of Strata for each ore generation feature.
 
