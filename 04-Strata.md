@@ -13,33 +13,47 @@ Note: EE does not come with any pre-configured strata, and therefore creation of
 `"id": "string"` - _[* Required]_
 
 > Used for all registry naming conventions, and should be a unique identifier for each strata.
-
-> example: `"id": "stone"`
+>
+> example: `"id": "granite"`
 
 `"baseTexture": "string"` - _[* Required]_
 
 > A Resource Location string of the strata type's texture. 
+>
+> example: `"baseTexture": "minecraft:block/granite"`
 
 `"suffix": "string"` - _[* Required]_
 
 > Used for ore registry and data generation of that specific strata.
+>
+> example: `"suffix": "granite"`
 
-`"fillerType": [ "list of strings" ]` - _[* Required]_
+`"fillerType": "strings"` - _[* Required]_
 
 > Used to determine a list of Strata for each ore generation feature.
+>
+> example: `"fillerType": "minecraft:granite"`
 
 `"localizedName": "string"` - _[* Required]_
 
 > Used for the generation of the lang (en_us) entries of the strata-based ores.
+>
+> example: `"localizedName": "Granite"`
 
 `"harvestTool": "string"`
 
 > Determines the harvest tool requirement for the strata ore block. Only Vanilla tools are accepted, and they are the following: `pickaxe` `axe` `hoe` `shovel`
+>
+> example: `"harvestTool": "pickaxe"`
 
-`"hardness": integer`
+`"hardness": float`
 
 > Determines the hardness of the strata ore block.
+>
+> example: `"hardness": 0.5`
 
-`"resistance": integer`
+`"resistance": float`
 
 > Determines the resistance of the strata ore block.
+>
+> example: `"resistance": 0.7`
