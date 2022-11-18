@@ -17,10 +17,37 @@ An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 
 ## Material Core module:
  _[All fields are Required]_
-- `"id"`: Used for all registry naming conventions, and should be a unique identifier for each material.
-- `"source"`: Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
-- `"localizedName"`: Used for the generation of the lang (en_us) entries of the material.
-- `"processedTypes"`: A list object which contains a list of strings of supported types (i.e. `storage_block`, `ingot`, `gear` ..etc.). A complete list of supported Processed Types can be found here. [ADD LINK TO PROCESSED TYPES]
+
+`"id": "string"`
+
+> Used for all registry naming conventions, and should be a unique identifier for each material.
+>
+> <sup>example: `"id": "iridium"`</sup>
+
+`"source": "string"`
+
+> Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
+>
+> <sup>example: `"source": "modded"`</sup>
+
+`"localizedName": "string"`
+
+> Used for the generation of the lang (en_us) entries of the material.
+>
+> <sup>example: `"localizedName": "Iridium"`</sup>
+
+`"processedTypes": [ "string" ]`
+
+> A list object which contains a list of strings of supported types. A complete list of supported Processed Types can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/03-Materials#list-of-processed-types).
+>
+> <sup>example: `"processedTypes": ["storage_block", "ingot", "ore", "gear"]`</sup>
+
+`"disableDefaultOre": boolean`
+
+>  This field affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials..
+>
+> <sup>example: `"disableDefaultOre": false`</sup>
+
 - `"disableDefaultOre"`: This field affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials.
 
 ## Material Properties module:
