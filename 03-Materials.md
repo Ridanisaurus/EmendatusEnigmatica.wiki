@@ -17,25 +17,25 @@ An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 
 ## Material Core module:
  
-`"id": "string"` _[* Required]_
+`"id": "string"` - _[* Required]_
 
 > Used for all registry naming conventions, and should be a unique identifier for each material.
 >
 > <sup>example: `"id": "iridium"`</sup>
 
-`"source": "string"` _[* Required]_
+`"source": "string"` - _[* Required]_
 
 > Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
 >
 > <sup>example: `"source": "modded"`</sup>
 
-`"localizedName": "string"` _[* Required]_
+`"localizedName": "string"` - _[* Required]_
 
 > Used for the generation of the lang (en_us) entries of the material.
 >
 > <sup>example: `"localizedName": "Iridium"`</sup>
 
-`"processedTypes": [ "string" ]` _[* Required]_
+`"processedTypes": [ "string" ]` - _[* Required]_
 
 > A list object which contains a list of strings of supported types. A complete list of supported Processed Types can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/03-Materials#list-of-processed-types).
 >
@@ -43,16 +43,41 @@ An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 
 `"disableDefaultOre": boolean`
 
->  This field affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials..
+> This field affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials.
 >
 > <sup>example: `"disableDefaultOre": false`</sup>
 
 ## Material Properties module:
-- `"materialType"` _[Required]_: Identifies whether the material is `metal`, `gem`, or `alloy` based.
-- `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold` `1: Stone` `2: Iron` `3: Diamond` `4: Netherite`
-- `"hasParticles"`: If set to `true`, the Ore block of this material will have particles. You can set your particles color in the Material Color module.
-- `"isBurnable"`: If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fuel.
-- `"burnTime"`: Determines the efficiency of the Material as a burnable fuel. The default should be `1600` which is similar to Vanilla Coal, and can smelt 8 items.
+
+`"materialType": "string"` - _[* Required]_
+
+> Identifies whether the material is `metal`, `gem`, or `alloy` based.
+>
+> <sup>example: `"materialType": "metal"`</sup>
+
+`"harvestLevel": integer`
+
+> Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold` `1: Stone` `2: Iron` `3: Diamond` `4: Netherite`
+>
+> <sup>example: `"harvestLevel": 3`</sup>
+
+`"hasParticles": boolean`
+
+> If set to `true`, the Ore block of this material will have particles. You can set your particles color in the Material Color module.
+>
+> <sup>example: `"hasParticles": true`</sup>
+
+`"isBurnable": boolean`
+
+> If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fuel.
+>
+> <sup>example: `"isBurnable": true`</sup>
+
+`"burnTime": integer`
+
+> Determines the efficiency of the Material as a burnable fuel. The default should be `1600` which is similar to Vanilla Coal, and can smelt 8 items.
+>
+> <sup>example: `"burnTime": 3600`</sup>
 
 ## Material Ore Drop module:
 _[Required if a material is `gem` based, and has `ore` as a Processed Type]_
