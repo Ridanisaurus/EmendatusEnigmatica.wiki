@@ -48,8 +48,6 @@ An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 >
 > <sup>example: `"disableDefaultOre": false`</sup>
 
-- `"disableDefaultOre"`: This field affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials.
-
 ## Material Properties module:
 - `"materialType"` _[Required]_: Identifies whether the material is `metal`, `gem`, or `alloy` based.
 - `"harvestLevel"`: Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold` `1: Stone` `2: Iron` `3: Diamond` `4: Netherite`
