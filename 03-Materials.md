@@ -153,31 +153,121 @@ Splashing recipe is generated when the Material contains `crushed_ore` and `nugg
 >
 > <sup>example: `"secondOutput": "minecraft:apple"`</sup>
 
-- `"secondOutput"`: Determines the item created for the 2nd output.
-- `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
-- `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
+`"secondOutputCount": integer`
+
+> Determines the count of the item created for the 2nd output.
+>
+> <sup>example: `"secondOutputCount": 3`</sup>
+
+`"secondOutputChance": float`
+
+> Determines the chance of the item created for the 2nd output.
+>
+> <sup>example: `"secondOutputChance": 0.35`</sup>
+
 ### Thermal _[Pulvering]_:
 Pulverizer recipe is generated when the Material contains `ingot` and `dust`, `gem` and `dust`, `ore` and `dust`, or `ore` and `gem` processed types.
-- `"firstOutputCount"`: Determines the count of the item created for the 1st output.
-- `"firstOutputChance"`: Determines the chance of the item created for the 1st output.
-- `"secondOutput"`: Determines the item created for the 2nd output.
-- `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
-- `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
+
+`"firstOutputCount": integer`
+
+> Determines the count of the item created for the 1st output.
+>
+> <sup>example: `"firstOutputCount": 2`</sup>
+
+`"firstOutputChance": float`
+
+> Determines the chance of the item created for the 1st output.
+>
+> <sup>example: `"firstOutputChance": 0.3`</sup>
+
+`"secondOutput": "string"`
+
+> Determines the item created for the 2nd output.
+>
+> <sup>example: `"secondOutput": "minecraft:ghast_tear"`</sup>
+
+`"secondOutputCount": integer`
+
+> Determines the count of the item created for the 2nd output.
+>
+> <sup>example: `"secondOutputCount": 6`</sup>
+
+`"secondOutputChance": float`
+
+> Determines the chance of the item created for the 2nd output.
+>
+> <sup>example: `"secondOutputChance": 0.45`</sup>
+
 ### Thermal _[Induction Smelting]_:
 Induction Smelter recipe is generated when the Material contains an `dust` and `ingot`, `ore` and `ingot`, `ore` and `gem` processed types.
-It also supports the creation of Alloy recipes based on the input of items in this section, and if the `materialType` is set to `alloy`.
-- `"firstOutputCount"`: Determines the count of the item created for the 1st output.
-- `"firstOutputChance"`: Determines the chance of the item created for the 1st output.
-- `"secondOutput"`: Determines the item created for the 2nd output.
-- `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
-- `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
 
-- `"firstInput"`: Determines the item used for the 1st input for an Alloy.
-- `"firstInputCount"`: Determines the count of the item used for the 1st input for an Alloy.
-- `"secondInput"`: Determines the item used for the 2nd input for an Alloy.
-- `"secondInputCount"`: Determines the count of the item used for the 2nd input for an Alloy.
-- `"thirdInput"`: Determines the item used for the 3rd input for an Alloy.
-- `"thirdInputCount"`: Determines the count of the item used for the 3rd input for an Alloy.
+`"firstOutputCount": integer`
+
+> Determines the count of the item created for the 1st output.
+>
+> <sup>example: `"firstOutputCount": 4`</sup>
+
+`"firstOutputChance": float`
+
+> Determines the chance of the item created for the 1st output.
+>
+> <sup>example: `"firstOutputChance": 0.27`</sup>
+
+`"secondOutput": "string"`
+
+> Determines the item created for the 2nd output.
+>
+> <sup>example: `"secondOutput": "minecraft:ender_pearl"`</sup>
+
+`"secondOutputCount": integer`
+
+> Determines the count of the item created for the 2nd output.
+>
+> <sup>example: `"secondOutputCount": 5`</sup>
+
+`"secondOutputChance": float`
+
+> Determines the chance of the item created for the 2nd output.
+>
+> <sup>example: `"secondOutputChance": 0.32`</sup>
+
+The creation of Alloy induction recipes is also supported, and it is based on the input of items in this section, and if the `materialType` is set to `alloy`.
+
+`"firstInput": "string"`
+
+> Determines the item used for the 1st input for an Alloy.
+>
+> <sup>example: `"firstInput": "minecraft:gold_ingot"`</sup>
+
+`"firstInputCount": integer`
+
+> Determines the count of the item used for the 1st input for an Alloy.
+>
+> <sup>example: `"firstInputCount": 1`</sup>
+
+`"secondInput": "string"`
+
+> Determines the item used for the 2nd input for an Alloy.
+>
+> <sup>example: `"secondInput": "minecraft:iron_nugget"`</sup>
+
+`"secondInputCount": integer`
+
+> Determines the count of the item used for the 2nd input for an Alloy.
+>
+> <sup>example: `"secondInputCount": 5`</sup>
+
+`"thirdInput": "string"`
+
+> Determines the item used for the 3rd input for an Alloy.
+>
+> <sup>example: `"thirdInput": "emendatusenigmatica:iridium_ingot"`</sup>
+
+`"thirdInputCount": integer`
+
+> Determines the count of the item used for the 3rd input for an Alloy.
+>
+> <sup>example: `"thirdInputCount": 2`</sup>
 
 ## List of Mod Compat:
 **Note:** If a mod you want is missing, you can either request it on [Github](https://github.com/Ridanisaurus/EmendatusEnigmatica/issues), or create your own recipe through other means like [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs) for example.
