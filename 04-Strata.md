@@ -10,37 +10,37 @@ Note: EE does not come with any pre-configured strata, and therefore creation of
 
 ## Strata Core module:
 
-> "id": "string" - _[* Required]_
+`"id": "string"` - _[* Required]_
 
-Used for all registry naming conventions, and should be a unique identifier for each strata. 
+> Used for all registry naming conventions, and should be a unique identifier for each strata. 
 
-> "baseTexture": "string" - _[* Required]_
+`"baseTexture": "string"` - _[* Required]_
 
-A Resource Location string of the strata type's texture. 
+> A Resource Location string of the strata type's texture. 
 
-> "suffix": "string" - _[* Required]_
+`"suffix": "string"` - _[* Required]_
 
-Used for ore registry and data generation of that specific strata.
+> Used for ore registry and data generation of that specific strata.
 
-> "fillerType": [ "list of strings" ] - _[* Required]_
+`"fillerType": [ "list of strings" ]` - _[* Required]_
 
-Used to determine a list of Strata for each ore generation feature.
+> Used to determine a list of Strata for each ore generation feature.
 
-> "localizedName": "string" - _[* Required]_
+`"localizedName": "string"` - _[* Required]_
 
-Used for the generation of the lang (en_us) entries of the strata-based ores.
+> Used for the generation of the lang (en_us) entries of the strata-based ores.
 
-> "harvestTool": "string"
+`"harvestTool": "string"`
 
-Determines the harvest tool requirement for the strata ore block. Only Vanilla tools are accepted, and they are the following: `pickaxe` `axe` `hoe` `shovel`
+> Determines the harvest tool requirement for the strata ore block. Only Vanilla tools are accepted, and they are the following: `pickaxe` `axe` `hoe` `shovel`
 
-> "hardness": integer
+`"hardness": integer`
 
-Determines the hardness of the strata ore block.
+> Determines the hardness of the strata ore block.
 
-> "resistance": integer
+`"resistance": integer`
 
-Determines the resistance of the strata ore block.
+> Determines the resistance of the strata ore block.
 
 ***
 
