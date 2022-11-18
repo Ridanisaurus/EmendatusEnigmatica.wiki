@@ -1,5 +1,3 @@
-# Examples:
-
 ## Materials:
 A couple of examples of material files for a Modded Metal, a Vanilla Gem, and an Alloy.
 
