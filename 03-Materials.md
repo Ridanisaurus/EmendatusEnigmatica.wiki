@@ -13,6 +13,8 @@ An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 
 ***
 
+# Material JSON file content:
+
 ## Material Core module:
  _[All fields are Required]_
 - `"id"`: Used for all registry naming conventions, and should be a unique identifier for each material.
