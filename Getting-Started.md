@@ -1,4 +1,3 @@
-# Getting Started:
 Before starting with the setup and configuration, you need to run the mod at least once in order to generate its config folder which will house all your custom JSON files.
 Once the initial run has been completed, you will find the following sub-folders inside `config/emendatusenigmatica`;
 - **Material:** This folder is used to register new Materials, with their processed types and properties. For information on how to set them up click here. [ADD MATERIALS SECTION LINK]
