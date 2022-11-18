@@ -24,7 +24,7 @@
 >
 > <sup>example: `"dimension": "minecraft:the_end"`</sup>
 
-`"biomes": ["string"]` - _[* Required]_
+`"biomes": ["string"]`
 
 > A list object which contains a list of strings of which biomes (both vanilla, and modded) should this deposit generation occur.
 > You can leave the list empty and it will flag all the biomes of that deposit's dimension as whitelisted.
@@ -49,6 +49,11 @@ Based on the type of the deposit provided, one of the following modules should b
 >
 > <sup>example: `"material": "zinc"` or `"block": "minecraft:diamond_block"`</sup>
 
+`"material": "string"` or `"block": "string"` - _[* Required]_
+
+> Determines the material/block that should be used by this deposit for ore generation. The usage of `block` is beneficial for when you want to generate a specific block in the world, like a custom stone for example. If the field is set to `material`, then the value should be the `id` of a material file. Otherwise, the field should be set to `block` and its value should be he Resource Location of a block.
+>
+> <sup>example: `"material": "zinc"` or `"block": "minecraft:diamond_block"`</sup>
 - `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 - `"chance"`: Determines the chance per chunk of the feature.
 - `"size"`: Determines the size of the feature.
