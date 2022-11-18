@@ -49,19 +49,53 @@ Based on the type of the deposit provided, one of the following modules should b
 >
 > <sup>example: `"material": "zinc"` or `"block": "minecraft:diamond_block"`</sup>
 
-`"material": "string"` or `"block": "string"` - _[* Required]_
+`"fillerTypes": ["string"]` - _[* Required]_
 
-> Determines the material/block that should be used by this deposit for ore generation. The usage of `block` is beneficial for when you want to generate a specific block in the world, like a custom stone for example. If the field is set to `material`, then the value should be the `id` of a material file. Otherwise, the field should be set to `block` and its value should be he Resource Location of a block.
+> A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 >
-> <sup>example: `"material": "zinc"` or `"block": "minecraft:diamond_block"`</sup>
-- `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
-- `"chance"`: Determines the chance per chunk of the feature.
-- `"size"`: Determines the size of the feature.
-- `"minYLevel"`: Determines the minimum Y level in which this feature can generate.
-- `"maxYLevel"`: Determines the maximum Y level in which this feature can generate.
+> <sup>example: `"fillerTypes": ["minecraft_stone", "minecraft_granite", "minecraft_deepslate"]`</sup>
+
+`"chance": integer` - _[* Required]_
+
+> Determines the chance per chunk of the feature.
+>
+> <sup>example: `"chance": 10`</sup>
+
+`"size": integer` - _[* Required]_
+
+> Determines the size of the feature.
+>
+> <sup>example: `"size": 16`</sup>
+
+`"minYLevel": integer` - _[* Required]_
+
+> Determines the minimum Y level in which this feature can generate.
+>
+> <sup>example: `"minYLevel": 24`</sup>
+
+`"maxYLevel": integer` - _[* Required]_
+
+> Determines the maximum Y level in which this feature can generate.
+>
+> <sup>example: `"maxYLevel": 128`</sup>
 
 ## Sphere Deposit Config module:
-_[All fields are Required]_
+
+`"blocks": [{objects}]` - _[* Required]_
+
+> A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Sphere deposit can have an unlimited number of `blocks` objects.
+>
+> <sup>example: `"blocks": [
+      {
+        "material": "iron",
+        "weight": 10
+      },
+      {
+        "material": "gold",
+        "weight": 3
+      }
+    ]`</sup>
+
 - `"blocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Sphere deposit can have an unlimited number of `blocks` objects.
 - _object data:_
    1. `"material"` This field takes the material `id` as a value.
