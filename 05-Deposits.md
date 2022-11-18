@@ -85,23 +85,13 @@ Based on the type of the deposit provided, one of the following modules should b
 
 > A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Sphere deposit can have an unlimited number of `blocks` objects.
 >
-> <sup>example: `"blocks": [
-      {
-        "material": "iron",
-        "weight": 10
-      },
-      {
-        "material": "gold",
-        "weight": 3
-      }
-    ]`</sup>
+> `"material"` This field takes the material `id` as a value.
+> `"block"` This field takes the Resource Location of a block as a value.
+> `"tag"` This field takes a forge tag string as a value. (i.e. `"forge:ores/aluminum"`)
+> `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
+>
+> <sup>example: `"blocks": [{"material": "iron", "weight": 10}, {"tag": "forge:ores/gold", "weight": 3}, {"block": "minecraft:diamond_block", "weight": 1}]`</sup>
 
-- `"blocks"`: A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Sphere deposit can have an unlimited number of `blocks` objects.
-- _object data:_
-   1. `"material"` This field takes the material `id` as a value.
-   2. `"block"` This field takes the Resource Location of a block as a value.
-   3. `"tag"` This field takes a forge tag string as a value. (i.e. `"forge:ores/aluminum"`)
-   4. `"weight"` This field takes a numerical value which determines how likely this block object is to generate over other block objects in the same feature.
 - `"fillerTypes"`: A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 - `"chance"`: Determines the chance per chunk of the feature.
 - `"radius"`: Determines the radius of the sphere feature.
