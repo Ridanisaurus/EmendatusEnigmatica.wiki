@@ -10,11 +10,32 @@
 ***
 
 ## Deposit Core module:
-_[All fields are Required]_
-- `"type"`: Determines the type of the deposit. At the moment, there are 3 available deposit types `"emendatusenigmatica:vanilla_deposit"`, `"emendatusenigmatica:sphere_deposit"`, and `"emendatusenigmatica:geode_deposit"`, with more deposits planned for future updates.
-- `"dimension"`: Identifies in which dimension should this deposit generation take effect.
-- `"biomes"`: A list object which contains a list of strings of which biomes (both vanilla, and modded) should this deposit generation occur.
-- `"registryName"`: Used for registry of the ore generation features, and should be a unique identifier for each deposit.
+
+`"type": "string"` - _[* Required]_
+
+> Determines the type of the deposit. At the moment, there are 3 available deposit types `"emendatusenigmatica:vanilla_deposit"`, `"emendatusenigmatica:sphere_deposit"`, and `"emendatusenigmatica:geode_deposit"`, with more deposits planned for future updates.
+>
+> <sup>example: `"type": "emendatusenigmatica:geode_deposit"`</sup>
+
+`"dimension": "string"` - _[* Required]_
+
+> Identifies in which dimension should this deposit generation take effect.
+> You can obtain the dimension resource location in-game by using `/execute in` and a list of dimension resource locations will be available for you.
+>
+> <sup>example: `"dimension": "minecraft:the_end"`</sup>
+
+`"biomes": ["string"]` - _[* Required]_
+
+> A list object which contains a list of strings of which biomes (both vanilla, and modded) should this deposit generation occur.
+> You can leave the list empty and it will flag all the biomes of that deposit's dimension as whitelisted.
+>
+> <sup>example: `"biomes": ["minecraft:dark_forest", "minecraft:plains", "minecraft:savanna"]`</sup>
+
+`"registryName": "string"` - _[* Required]_
+
+> Used for registry of the ore generation features, and should be a unique identifier for each deposit.
+>
+> <sup>example: `"registryName": "vanilla_nether_uranium_deposit"`</sup>
 
 Based on the type of the deposit provided, one of the following modules should be used.
 
