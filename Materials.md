@@ -6,9 +6,9 @@ To create a new material:
 
 The file you have just created represents a Material Data Object
 Below you will find a more detailed break down of a Material Data Object showing what is required for each material and giving a brief explanation of each module and data field. All Data Generation will be done by the mod the next time you run your game.  
-An example of a complete material file can be found here. [ADD EXAMPLES LINK]
+An example of a complete material file can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Examples).
 
-**Note:** The mod is capable of using the material color data in this file to create tint-based textures for your materials, however should you prefer a more artistic option you can provide your own textures through a custom Resource Pack. More information on how to setup your own EE Resource Pack and a set of available textures and texture templates are available here [ADD RESOURCES LINK].  If no texture is provided via a resource pack the mod will automatically generate textures the next time the game is run.
+**Note:** The mod is capable of using the material color data in this file to create tint-based textures for your materials, however should you prefer a more artistic option you can provide your own textures through a custom Resource Pack. More information on how to setup your own EE Resource Pack and a set of available textures and texture templates are available [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Resources).  If no texture is provided via a resource pack the mod will automatically generate textures the next time the game is run.
 
 ***
 
