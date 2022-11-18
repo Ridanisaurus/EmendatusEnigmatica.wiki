@@ -31,6 +31,7 @@ An example of a complete material file can be found [here](https://github.com/Ri
 `"localizedName": "string"` - _[* Required]_
 
 > Used for the generation of the lang (en_us) entries of the material.
+> This is the name you will see in game and in JEI
 >
 > <sup>example: `"localizedName": "Iridium"`</sup>
 
