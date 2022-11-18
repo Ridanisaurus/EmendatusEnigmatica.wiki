@@ -43,7 +43,7 @@ An example of a complete material file can be found [here](https://github.com/Ri
 
 `"disableDefaultOre": boolean`
 
-> This field affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials.
+> This field only affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials.
 >
 > <sup>example: `"disableDefaultOre": false`</sup>
 
