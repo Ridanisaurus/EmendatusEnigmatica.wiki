@@ -5,9 +5,9 @@
 - Create a *.json file inside this folder for each material you wish to add to the game.
 
 Below you will find a more detailed break down of a Material Data object showing what is required for each material and giving a brief explanation of each module and data field. All Data Generation will be done by the mod the next time you run your game. 
+An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 
 - The mod is capable of creating tint-based textures for your materials, however should you prefer a more artistic option you can provide your own textures through a custom Resource Pack. More information on how to setup your own EE Resource Pack and a set of available textures and texture templates are available here [ADD RESOURCES LINK]
-- An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 
 ***
 
