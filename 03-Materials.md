@@ -125,11 +125,34 @@ _[All colors should be Hexadecimal value without #]_
 While EE comes with compat integration for many mod recipes, some recipes require additional information such as the secondary outputs of Thermal and Create. The below fields are used to determine these values.
 ### Create _[Crushing]_:
 Crushing recipe is generated when the Material contains `ore` and `crushed_ore` processed types.
-- `"firstOutputCount"`: Determines the count of the item created for the 1st output.
-- `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
-- `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
+
+`"firstOutputCount": integer`
+
+> Determines the count of the item created for the 1st output.
+>
+> <sup>example: `"firstOutputCount": 2`</sup>
+
+`"secondOutputCount": integer`
+
+> Determines the count of the item created for the 2nd output.
+>
+> <sup>example: `"secondOutputCount": 4`</sup>
+
+`"secondOutputChance": float`
+
+> Determines the chance of the item created for the 2nd output.
+>
+> <sup>example: `"secondOutputCount": 0.25`</sup>
+
 ### Create _[Splashing]_:
 Splashing recipe is generated when the Material contains `crushed_ore` and `nugget` processed types.
+
+`"secondOutput": "string"`
+
+> Determines the item created for the 2nd output.
+>
+> <sup>example: `"secondOutput": "minecraft:apple"`</sup>
+
 - `"secondOutput"`: Determines the item created for the 2nd output.
 - `"secondOutputCount"`: Determines the count of the item created for the 2nd output.
 - `"secondOutputChance"`: Determines the chance of the item created for the 2nd output.
