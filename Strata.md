@@ -3,7 +3,7 @@ Note: EE does not come with any pre-configured strata, and therefore creation of
 - First locate the `emendatusenigmatica\strata` config folder inside the root config folder.
 - Create a *.json file inside this folder for each strata you wish to add to the game.
 - Below you will find a more detailed break down of the Strata Data object, and a brief explanation of each data field.
-- An example of a complete strata file can be found here. [ADD EXAMPLES LINK]
+- An example of a complete strata file can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Examples).
 
 ***
 
