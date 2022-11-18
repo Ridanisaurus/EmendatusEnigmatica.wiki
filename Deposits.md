@@ -1,4 +1,3 @@
-# Deposits:
 **Note:** EE does not come with any pre-configured deposits, and therefore creation of materials should be completely done by the modpack developer from scratch.
 
 - First locate the `emendatusenigmatica\deposit` config folder inside the root config folder.
