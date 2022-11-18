@@ -16,27 +16,26 @@ An example of a complete material file can be found here. [ADD EXAMPLES LINK]
 # Material JSON file content:
 
 ## Material Core module:
- _[All fields are Required]_
-
-`"id": "string"`
+ 
+`"id": "string"` _[* Required]_
 
 > Used for all registry naming conventions, and should be a unique identifier for each material.
 >
 > <sup>example: `"id": "iridium"`</sup>
 
-`"source": "string"`
+`"source": "string"` _[* Required]_
 
 > Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
 >
 > <sup>example: `"source": "modded"`</sup>
 
-`"localizedName": "string"`
+`"localizedName": "string"` _[* Required]_
 
 > Used for the generation of the lang (en_us) entries of the material.
 >
 > <sup>example: `"localizedName": "Iridium"`</sup>
 
-`"processedTypes": [ "string" ]`
+`"processedTypes": [ "string" ]` _[* Required]_
 
 > A list object which contains a list of strings of supported types. A complete list of supported Processed Types can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/03-Materials#list-of-processed-types).
 >
