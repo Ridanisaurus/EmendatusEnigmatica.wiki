@@ -81,7 +81,7 @@ An example of a complete material file can be found [here](https://github.com/Ri
 
 `"blockRecipeType": integer`
 
-> If the material has `gem` as a processed type, this field determines whether the block recipe 9x or 4x gems per block.
+> If the material has both `gem` and `storage_block` as processed types, this field can be used to determine whether the block recipe is 9x or 4x gems per block.
 >
 > <sup>example: `"blockRecipeType": 4`</sup>
 
