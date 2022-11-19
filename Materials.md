@@ -79,6 +79,12 @@ An example of a complete material file can be found [here](https://github.com/Ri
 >
 > <sup>example: `"burnTime": 3600`</sup>
 
+`"blockRecipeType": integer`
+
+> If the material has `gem` as a processed type, this field determines whether the block recipe 9x or 4x gems per block.
+>
+> <sup>example: `"blockRecipeType": 4`</sup>
+
 ## Material Ore Drop module:
 _[Required if the Material Type is set to `gem`, and has `ore` as a Processed Type]_
 
