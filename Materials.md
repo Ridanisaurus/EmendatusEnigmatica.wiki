@@ -124,6 +124,7 @@ _[All colors should be Hexadecimal value without #]_
 `"materialColor": "string"`
 
 > Used to tint textures if no actual texture is provided through a Resource Pack.
+> **DISCLAIMER:** This feature is still in-development, and there is a chance for the hue to shift to something outside of the input's color range. Changing the color value a little couple shift it back into range.
 >
 > <sup>example: `"materialColor": "b5a642"`</sup>
 
