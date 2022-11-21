@@ -1,10 +1,11 @@
 **Note:** EE does not come with any pre-configured deposits, and therefore creation of materials should be completely done by the modpack developer from scratch.
 
-- First locate the `emendatusenigmatica\deposit` config folder inside the root config folder.
+- Locate the `emendatusenigmatica\deposit` config folder inside the root config folder.
 - Create a *.json file inside this folder for each deposit you wish to add to the game.
-- You can create multiple deposits for the same material to have different generation options.
-- Below you will find a more detailed break down of each Deposit Data object, what is required for each deposit, and a brief explanation of each module and data field.
-- An example of a complete deposit file can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Examples).
+- You can create multiple deposits for the same material with different generation options.
+
+Below you will find a more detailed break down of the Deposit Data object, and a brief explanation of each data field. 
+An example of a complete strata file can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Examples).
 
 ***
 
