@@ -145,15 +145,13 @@ _[All colors should be Hexadecimal value without #]_
 
 > Used to tint textures if no actual texture is provided through a Resource Pack.
 >
-> **DISCLAIMER:** This feature is still in-development, and there is a chance for the hue to shift to something outside of the input's color range. Changing the color value a little couple shift it back into range.
->
 > <sup>example: `"materialColor": "b5a642"`</sup>
 
 ## Material Compat module:
 While EE comes with compat integration for many mod recipes, some recipes require additional information such as the secondary outputs of Thermal and Create. The below fields are used to determine these values.
-The first step is to setup the mod compat, and recipe type objects as the following `"create": { "crushing": { ... }, "splashing": { ... } }` for Create, or `"thermal": { "induction": { ... } }` for thermal.
+The first step is to setup the mod compat, and recipe type objects as the following `"create": { "crushing": { ... }, "splashing": { ... } }` for Create, or `"thermal": { "induction": { ... } }` for Thermal Expansion.
 
-Based on the mod/recipe type selected, the rest of the fields can be populated with the information below;
+Based on the mod/recipe type objects you setup, the rest of the fields can be populated with the below information;
 ### Create _[Crushing]_:
 Crushing recipe is generated when the Material contains `ore` and `crushed_ore` processed types.
 
