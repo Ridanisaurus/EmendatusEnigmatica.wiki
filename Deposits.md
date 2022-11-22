@@ -39,7 +39,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 
 `"config": { json object }`
 
-> This json object houses the deposit configuration, and based on the type of the deposit provided, one of the following modules should be used;
+> This json object houses the deposit configuration, and based on the `type` of the deposit provided, one of the following modules should be used;
 
 ## Vanilla Deposit Config module:
 
