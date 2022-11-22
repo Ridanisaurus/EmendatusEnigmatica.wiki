@@ -151,7 +151,8 @@ _[All colors should be Hexadecimal value without #]_
 
 ## Material Compat module:
 While EE comes with compat integration for many mod recipes, some recipes require additional information such as the secondary outputs of Thermal and Create. The below fields are used to determine these values.
-The first step is to setup the mod compat, and recipe type objects as the following `"create": { "crushing": { ... } }` for Create, or `"thermal": { "induction": { ... } }` for example. 
+The first step is to setup the mod compat, and recipe type objects as the following `"create": { "crushing": { ... }, "splashing": { ... } }` for Create, or `"thermal": { "induction": { ... } }` for thermal.
+
 Based on the mod/recipe type selected, the rest of the fields can be populated with the information below;
 ### Create _[Crushing]_:
 Crushing recipe is generated when the Material contains `ore` and `crushed_ore` processed types.
