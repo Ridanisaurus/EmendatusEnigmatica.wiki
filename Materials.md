@@ -37,7 +37,7 @@ An example of a complete material file can be found [here](https://github.com/Ri
 
 `"processedTypes": [ "string" ]` - _[* Required]_
 
-> A list object which contains a list of strings of supported types. A complete list of supported Processed Types can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/03-Materials#list-of-processed-types).
+> A list object which contains a list of strings of supported types. A complete list of supported Processed Types can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#list-of-processed-types).
 >
 > <sup>example: `"processedTypes": ["storage_block", "ingot", "ore", "gear"]`</sup>
 
