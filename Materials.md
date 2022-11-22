@@ -287,7 +287,7 @@ The creation of Alloy induction recipes is also supported, and it is based on th
 - Thermal: Pulverizer and Induction Smelter recipes.
 
 ## List of currently available Processed Types:
-`storage_block`
+General: `storage_block`
 `ingot`
 `gem`
 `ore`
@@ -298,11 +298,16 @@ The creation of Alloy induction recipes is also supported, and it is based on th
 `gear`
 `rod`
 `fluid`
-`slurry`
+
+Mekanism: `slurry`
 `crystal`
 `shard`
 `clump`
 `dirty_dust`
-`fragment`
+
+
+Blood Magic: `fragment`
 `gravel`
-`crushed_ore`
+
+
+Create: `crushed_ore`
