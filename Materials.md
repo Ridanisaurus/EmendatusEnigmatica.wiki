@@ -49,22 +49,22 @@ An example of a complete material file can be found [here](https://github.com/Ri
 
 `"properties": { json object }`
 
-> This jsob object houses the [Material Properties module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-properties-module).
+> This json object houses the [Material Properties module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-properties-module).
 >
 
 `"oreDrop": { json object }`
 
-> This jsob object houses the [Material Ore Drop module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-ore-drop-module).
+> This json object houses the [Material Ore Drop module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-ore-drop-module).
 >
 
 `"colors": { json object }`
 
-> This jsob object houses the [Material Color module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-color-module).
+> This json object houses the [Material Color module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-color-module).
 >
 
 `"compat": { json object }`
 
-> This jsob object houses the [Material Compat module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-compat-module).
+> This json object houses the [Material Compat module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-compat-module).
 >
 
 ## Material Properties module:
