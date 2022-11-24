@@ -267,6 +267,17 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 }
 ```
 
+### Netherrack
+```
+{
+  "id": "minecraft_netherrack",
+  "baseTexture": "minecraft:block/netherrack",
+  "suffix": "netherrack",
+  "fillerType": "minecraft:netherrack",
+  "localizedName": "Netherrack"
+}
+```
+
 ***
 
 ## Deposits
