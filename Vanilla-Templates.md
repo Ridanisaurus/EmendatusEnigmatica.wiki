@@ -1,0 +1,241 @@
+## Materials:
+A set of Vanilla material files/templates.
+
+### Coal
+```
+{
+  "id": "coal",
+  "source": "vanilla",
+  "localizedName": "Coal",
+  "removeDefaultOre": true,
+  "processedTypes": [
+    "ore",
+    "dust",
+    "plate",
+    "gear",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 0,
+    "isBurnable": true,
+    "burnTime": 1600
+  },
+  "oreDrop": {
+    "drop": "minecraft:coal",
+    "min": 1,
+    "max": 1
+  }
+}
+```
+
+### Copper
+```
+{
+  "id": "copper",
+  "source": "vanilla",
+  "localizedName": "Copper",
+  "removeDefaultOre": true,
+  "processedTypes": [
+	"ore",
+	"dust",
+	"plate",
+	"gear",
+	"rod"
+  ],
+  "properties": {
+	"materialType": "metal",
+	"harvestLevel": 1
+  },
+  "oreDrop": {
+	"drop": "minecraft:raw_copper",
+	"min": 2,
+	"max": 5
+  }
+}
+```
+
+### Iron
+```
+{
+  "id": "iron",
+  "source": "vanilla",
+  "localizedName": "Iron",
+  "removeDefaultOre": true,
+  "processedTypes": [
+    "ore",
+    "dust",
+    "plate",
+    "gear",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 1
+  },
+  "oreDrop": {
+    "drop": "minecraft:raw_iron",
+    "min": 1,
+    "max": 1
+  }
+}
+```
+
+### Gold
+```
+{
+  "id": "gold",
+  "source": "vanilla",
+  "localizedName": "Gold",
+  "removeDefaultOre": true,
+  "processedTypes": [
+    "ore",
+    "dust",
+    "plate",
+    "gear",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "oreDrop": {
+    "drop": "minecraft:raw_gold",
+    "min": 1,
+    "max": 1
+  }
+}
+```
+
+### Lapis Lazuli
+```
+{
+  "id": "lapis",
+  "source": "vanilla",
+  "localizedName": "Lapis Lazuli",
+  "removeDefaultOre": true,
+  "processedTypes": [
+    "ore",
+    "dust",
+    "plate",
+    "gear",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 1
+  },
+  "oreDrop": {
+    "drop": "minecraft:lapis_lazuli",
+    "min": 4,
+    "max": 9
+  }
+}
+```
+
+### Redstone
+```
+{
+  "id": "redstone",
+  "source": "vanilla",
+  "localizedName": "Redstone",
+  "removeDefaultOre": true,
+  "processedTypes": [
+    "ore",
+    "plate",
+    "gear",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2,
+    "hasParticles": true
+  },
+  "oreDrop": {
+    "drop": "minecraft:redstone",
+    "min": 4,
+    "max": 5
+  },
+  "colors": {
+    "particlesColor": "ff0000"
+  }
+}
+```
+
+### Diamond
+```
+{
+  "id": "diamond",
+  "source": "vanilla",
+  "localizedName": "Diamond",
+  "removeDefaultOre": true,
+  "processedTypes": [
+    "ore",
+    "dust",
+    "plate",
+    "gear",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "oreDrop": {
+    "drop": "minecraft:diamond",
+    "min": 1,
+    "max": 1
+  }
+}
+```
+
+### Emerald
+```
+{
+  "id": "emerald",
+  "source": "vanilla",
+  "localizedName": "Emerald",
+  "removeDefaultOre": true,
+  "processedTypes": [
+    "ore",
+    "dust",
+    "plate",
+    "gear",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "oreDrop": {
+    "drop": "minecraft:emerald",
+    "min": 1,
+    "max": 1
+  }
+}
+```
+
+### Nether Quartz
+```
+{
+  "id": "quartz",
+  "source": "vanilla",
+  "localizedName": "Nether Quartz",
+  "removeDefaultOre": true,
+  "processedTypes": [
+	"ore",
+	"dust",
+	"plate",
+	"gear",
+	"rod"
+  ],
+  "properties": {
+	"materialType": "gem",
+	"harvestLevel": 0
+  },
+  "oreDrop": {
+	"drop": "minecraft:quartz",
+	"min": 1,
+	"max": 1
+  }
+}
+```
