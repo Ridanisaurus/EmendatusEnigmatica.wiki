@@ -240,3 +240,38 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   }
 }
 ```
+
+***
+
+## Strata
+
+### Stone
+```
+{
+  "id": "minecraft_stone",
+  "baseTexture": "minecraft:block/stone",
+  "suffix": "stone",
+  "fillerType": "minecraft:stone",
+  "localizedName": "Stone"
+}
+```
+
+### Deepslate
+```
+{
+  "id": "minecraft_deepslate",
+  "baseTexture": "minecraft:block/deepslate",
+  "suffix": "deepslate",
+  "fillerType": "minecraft:deepslate",
+  "localizedName": "Deepslate"
+}
+```
+
+***
+
+## Deposits
+
+### Coal
+```
+
+```
