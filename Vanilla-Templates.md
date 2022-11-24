@@ -31,7 +31,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Copper
-```
+```JSON
 {
   "id": "copper",
   "source": "vanilla",
@@ -57,7 +57,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Iron
-```
+```JSON
 {
   "id": "iron",
   "source": "vanilla",
@@ -83,7 +83,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Gold
-```
+```JSON
 {
   "id": "gold",
   "source": "vanilla",
@@ -109,7 +109,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Lapis Lazuli
-```
+```JSON
 {
   "id": "lapis",
   "source": "vanilla",
@@ -135,7 +135,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Redstone
-```
+```JSON
 {
   "id": "redstone",
   "source": "vanilla",
@@ -164,7 +164,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Diamond
-```
+```JSON
 {
   "id": "diamond",
   "source": "vanilla",
@@ -190,7 +190,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Emerald
-```
+```JSON
 {
   "id": "emerald",
   "source": "vanilla",
@@ -216,7 +216,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Nether Quartz
-```
+```JSON
 {
   "id": "quartz",
   "source": "vanilla",
@@ -246,7 +246,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ## Strata
 
 ### Stone
-```
+```JSON
 {
   "id": "minecraft_stone",
   "baseTexture": "minecraft:block/stone",
@@ -257,7 +257,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Deepslate
-```
+```JSON
 {
   "id": "minecraft_deepslate",
   "baseTexture": "minecraft:block/deepslate",
@@ -268,7 +268,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ```
 
 ### Netherrack
-```
+```JSON
 {
   "id": "minecraft_netherrack",
   "baseTexture": "minecraft:block/netherrack",
@@ -284,7 +284,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 As of the latest version of Minecraft, some of the Vanilla Ores have multiple spawn configurations. Multiple configuration templates can be found below per Material.
  
 ### Coal
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -305,7 +305,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -328,7 +328,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
 ```
 
 ### Copper
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -349,7 +349,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -372,7 +372,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
 ```
 
 ### Iron 
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -393,7 +393,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -414,7 +414,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -437,7 +437,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
 ```
 
 ### Gold
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -462,7 +462,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -483,7 +483,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -504,7 +504,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:the_nether",
@@ -525,7 +525,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:the_nether",
@@ -549,7 +549,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
 ```
 
 ### Diamond
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -570,7 +570,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -591,7 +591,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -614,7 +614,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
 ```
 
 ### Emerald
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -647,7 +647,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
 ```
 
 ### Lapis Lazuli
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -668,7 +668,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -691,7 +691,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
 ```
 
 ### Redstone
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -712,7 +712,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -735,7 +735,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
 ```
 
 ## Nether Quartz
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:the_nether",
@@ -756,7 +756,7 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:the_nether",
