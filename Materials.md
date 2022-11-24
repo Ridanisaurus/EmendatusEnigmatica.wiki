@@ -16,112 +16,135 @@ An example of a complete material file can be found [here](https://github.com/Ri
 
 ## Material Core module:
  
-`"id": "string"` - _[* Required]_
-
+```JSON
+"id": ""
+```
+<sup>* REQUIRED FIELD</sup>
 > Used for all registry naming conventions, note: this must be a unique identifier for each material.
 >
 > <sup>example: `"id": "iridium"`</sup>
 
-`"source": "string"` - _[* Required]_
-
+```JSON
+"source": ""
+```
+<sup>* REQUIRED FIELD</sup>
 > Identifies whether the material added is `vanilla`, or `modded`. This field affects recipes, and other data generation.
 >
 > <sup>example: `"source": "modded"`</sup>
 
-`"localizedName": "string"` - _[* Required]_
-
+```JSON
+"localizedName": ""
+```
+<sup>* REQUIRED FIELD</sup>
 > Used for the generation of the lang (en_us) entries of the material.
 > This is the name you will see in game and in JEI
 >
 > <sup>example: `"localizedName": "Iridium"`</sup>
 
-`"processedTypes": [ "string" ]` - _[* Required]_
-
+```JSON
+"processedTypes": [ ]
+```
+<sup>* REQUIRED FIELD</sup>
 > A list object which contains a list of strings of supported types. A complete list of supported Processed Types can be found [here](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#list-of-currently-available-processed-types).
 >
 > <sup>example: `"processedTypes": ["storage_block", "ingot", "ore", "gear"]`</sup>
 
-`"disableDefaultOre": boolean`
-
+```JSON
+"disableDefaultOre": true
+```
 > This field only affects `"source": "vanilla"` materials, and if set to `true`, it will disable the ore generation of these materials.
 >
 > <sup>example: `"disableDefaultOre": false`</sup>
 
-`"properties": { json object }`
-
+```JSON
+"properties": { }
+```
 > This json object houses the [Material Properties module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-properties-module).
 >
 
-`"oreDrop": { json object }`
-
+```JSON
+"oreDrop": { }
+```
 > This json object houses the [Material Ore Drop module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-ore-drop-module).
 >
 
-`"colors": { json object }`
-
+```JSON
+"colors": { }
+```
 > This json object houses the [Material Color module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-color-module).
 >
 
-`"compat": { json object }`
-
+```JSON
+"compat": { }
+```
 > This json object houses the [Material Compat module](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Materials#material-compat-module).
 >
 
 ## Material Properties module:
 
-`"materialType": "string"` - _[* Required]_
-
+```JSON
+"materialType": ""
+```
+<sup>* REQUIRED FIELD</sup>
 > Identifies whether the material is `metal`, `gem`, or `alloy` based.
 >
 > <sup>example: `"materialType": "metal"`</sup>
 
-`"harvestLevel": integer`
-
+```JSON
+"harvestLevel": 0
+```
 > Determines the harvest level requirement of the appropriate tool. Only Vanilla tiers are accepted, and they are the following: `0: Wood/Gold` `1: Stone` `2: Iron` `3: Diamond` `4: Netherite`
 >
 > <sup>example: `"harvestLevel": 3`</sup>
 
-`"hasParticles": boolean`
-
+```JSON
+"hasParticles": true
+```
 > If set to `true`, the Ore block of this material will have particles. You can set your particles color in the Material Color module.
 >
 > <sup>example: `"hasParticles": true`</sup>
 
-`"isBurnable": boolean`
-
+```JSON
+"isBurnable": true
+```
 > If set to `true`, all Processed Types of this material will have a burn time associated with them, marking them as a valid furnace fuel.
 >
 > <sup>example: `"isBurnable": true`</sup>
 
-`"burnTime": integer`
-
+```JSON
+"burnTime": 0
+```
 > Determines the efficiency of the Material as a burnable fuel. The default should be `1600` which is similar to Vanilla Coal, and can smelt 8 items.
 >
 > <sup>example: `"burnTime": 3600`</sup>
 
-`"blockRecipeType": integer`
-
+```JSON
+"blockRecipeType": 0
+```
 > If the material has both `gem` and `storage_block` as processed types, this field can be used to determine whether the block recipe is 9x or 4x gems per block.
 >
 > <sup>example: `"blockRecipeType": 4`</sup>
 
 ## Material Ore Drop module:
-_[Required if the Material Type is set to `gem`, and has `ore` as a Processed Type]_
+_[Required if the Material has `ore`, but no `gem` or `raw` as a Processed Type, or if you want to specify a Min/Max drop count]_
 
-`"drop": "string"`
-
+```JSON
+"drop": ""
+```
 > If the material has no `gem` as a processed type, but it is a `gem` material type, this field can be used to determine the dropped item.
 >
 > <sup>example: `"drop": "minecraft:lapis_lazuli"`</sup>
 
-`"min": integer`
-
+```JSON
+"min": 0
+```
 > Determines the minimum number of drops when mining the ore.
 >
 > <sup>example: `"min": 4`</sup>
 
-`"max": integer`
-
+```JSON
+"max": 0
+```
 > Determines the maximum number of drops when mining the ore.
 >
 > <sup>example: `"max": 9`</sup>
@@ -129,20 +152,23 @@ _[Required if the Material Type is set to `gem`, and has `ore` as a Processed Ty
 ## Material Color module:
 _[All colors should be Hexadecimal value without #]_
 
-`"fluidColor": "string"`
-
+```JSON
+"fluidColor": ""
+```
 > Used to tint the Fluid and Fluid Bucket of the Material.
 >
 > <sup>example: `"fluidColor": "0099ff"`</sup>
 
-`"particlesColor": "string"`
-
+```JSON
+"particlesColor": ""
+```
 > Used for the particles color of the Material Ores if `hasParticles` is set to `true`.
 >
 > <sup>example: `"particlesColor": "c5dbed"`</sup>
 
-`"materialColor": "string"`
-
+```JSON
+"materialColor": ""
+```
 > Used to tint textures if no actual texture is provided through a Resource Pack.
 >
 > <sup>example: `"materialColor": "b5a642"`</sup>
@@ -155,20 +181,23 @@ Based on the mod/recipe type objects you setup, the rest of the fields can be po
 ### Create _[Crushing]_:
 Crushing recipe is generated when the Material contains `ore` and `crushed_ore` processed types.
 
-`"firstOutputCount": integer`
-
+```JSON
+"firstOutputCount": 0
+```
 > Determines the count of the item created for the 1st output.
 >
 > <sup>example: `"firstOutputCount": 2`</sup>
 
-`"secondOutputCount": integer`
-
+```JSON
+"secondOutputCount": 0
+```
 > Determines the count of the item created for the 2nd output.
 >
 > <sup>example: `"secondOutputCount": 4`</sup>
 
-`"secondOutputChance": float`
-
+```JSON
+"secondOutputChance": 0.0
+```
 > Determines the chance of the item created for the 2nd output.
 >
 > <sup>example: `"secondOutputCount": 0.25`</sup>
@@ -176,20 +205,23 @@ Crushing recipe is generated when the Material contains `ore` and `crushed_ore` 
 ### Create _[Splashing]_:
 Splashing recipe is generated when the Material contains `crushed_ore` and `nugget` processed types.
 
-`"secondOutput": "string"`
-
+```JSON
+"secondOutput": ""
+```
 > Determines the item created for the 2nd output.
 >
 > <sup>example: `"secondOutput": "minecraft:apple"`</sup>
 
-`"secondOutputCount": integer`
-
+```JSON
+"secondOutputCount": 0
+```
 > Determines the count of the item created for the 2nd output.
 >
 > <sup>example: `"secondOutputCount": 3`</sup>
 
-`"secondOutputChance": float`
-
+```JSON
+"secondOutputChance": 0.0
+```
 > Determines the chance of the item created for the 2nd output.
 >
 > <sup>example: `"secondOutputChance": 0.35`</sup>
@@ -197,32 +229,37 @@ Splashing recipe is generated when the Material contains `crushed_ore` and `nugg
 ### Thermal _[Pulvering]_:
 Pulverizer recipe is generated when the Material contains `ingot` and `dust`, `gem` and `dust`, `ore` and `dust`, or `ore` and `gem` processed types.
 
-`"firstOutputCount": integer`
-
+```JSON
+"firstOutputCount": 0
+```
 > Determines the count of the item created for the 1st output.
 >
 > <sup>example: `"firstOutputCount": 2`</sup>
 
-`"firstOutputChance": float`
-
+```JSON
+"firstOutputChance": 0.0
+```
 > Determines the chance of the item created for the 1st output.
 >
 > <sup>example: `"firstOutputChance": 0.3`</sup>
 
-`"secondOutput": "string"`
-
+```JSON
+"secondOutput": ""
+```
 > Determines the item created for the 2nd output.
 >
 > <sup>example: `"secondOutput": "minecraft:ghast_tear"`</sup>
 
-`"secondOutputCount": integer`
-
+```JSON
+"secondOutputCount": 0
+```
 > Determines the count of the item created for the 2nd output.
 >
 > <sup>example: `"secondOutputCount": 6`</sup>
 
-`"secondOutputChance": float`
-
+```JSON
+"secondOutputChance": 0.0
+```
 > Determines the chance of the item created for the 2nd output.
 >
 > <sup>example: `"secondOutputChance": 0.45`</sup>
@@ -230,70 +267,81 @@ Pulverizer recipe is generated when the Material contains `ingot` and `dust`, `g
 ### Thermal _[Induction Smelting]_:
 Induction Smelter recipe is generated when the Material contains an `dust` and `ingot`, `ore` and `ingot`, `ore` and `gem` processed types.
 
-`"firstOutputCount": integer`
-
+```JSON
+"firstOutputCount": 0
+```
 > Determines the count of the item created for the 1st output.
 >
 > <sup>example: `"firstOutputCount": 4`</sup>
 
-`"firstOutputChance": float`
-
+```JSON
+"firstOutputChance": 0.0
+```
 > Determines the chance of the item created for the 1st output.
 >
 > <sup>example: `"firstOutputChance": 0.27`</sup>
 
-`"secondOutput": "string"`
-
+```JSON
+"secondOutput": ""
+```
 > Determines the item created for the 2nd output.
 >
 > <sup>example: `"secondOutput": "minecraft:ender_pearl"`</sup>
 
-`"secondOutputCount": integer`
-
+```JSON
+"secondOutputCount": 0
+```
 > Determines the count of the item created for the 2nd output.
 >
 > <sup>example: `"secondOutputCount": 5`</sup>
 
-`"secondOutputChance": float`
-
+```JSON
+"secondOutputChance": 0.0
+```
 > Determines the chance of the item created for the 2nd output.
 >
 > <sup>example: `"secondOutputChance": 0.32`</sup>
 
 The creation of Alloy induction recipes is also supported, and it is based on the input of items in this section, and if the `materialType` is set to `alloy`.
 
-`"firstInput": "string"`
-
+```JSON
+"firstInput": ""
+```
 > Determines the item used for the 1st input for an Alloy.
 >
 > <sup>example: `"firstInput": "minecraft:gold_ingot"`</sup>
 
-`"firstInputCount": integer`
-
+```JSON
+"firstInputCount": 0
+```
 > Determines the count of the item used for the 1st input for an Alloy.
 >
 > <sup>example: `"firstInputCount": 1`</sup>
 
-`"secondInput": "string"`
-
+```JSON
+"secondInput": ""
+```
 > Determines the item used for the 2nd input for an Alloy.
 >
 > <sup>example: `"secondInput": "minecraft:iron_nugget"`</sup>
 
-`"secondInputCount": integer`
-
+```JSON
+"secondInputCount": 0
+```
 > Determines the count of the item used for the 2nd input for an Alloy.
 >
 > <sup>example: `"secondInputCount": 5`</sup>
 
-`"thirdInput": "string"`
-
+```JSON
+"thirdInput": ""
+```
 > Determines the item used for the 3rd input for an Alloy.
 >
 > <sup>example: `"thirdInput": "emendatusenigmatica:iridium_ingot"`</sup>
 
-`"thirdInputCount": integer`
-
+```JSON
+"thirdInputCount": 0
+```
 > Determines the count of the item used for the 3rd input for an Alloy.
 >
 > <sup>example: `"thirdInputCount": 2`</sup>
