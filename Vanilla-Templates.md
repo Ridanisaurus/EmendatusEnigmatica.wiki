@@ -1,5 +1,6 @@
+Below are a set of Vanilla Material and Deposit files.
+
 ## Materials:
-A set of Vanilla material files/templates.
 
 ### Coal
 ```
