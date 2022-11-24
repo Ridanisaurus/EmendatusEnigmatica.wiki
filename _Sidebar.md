@@ -13,4 +13,5 @@
   * [Sphere Deposit Configuration](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Deposits#sphere-deposit-config-module)
   * [Geode Deposit Configuration](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Deposits#geode-deposit-config-module)
 ### [Examples](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Examples)
+### [Vanilla Templates](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Vanilla-Templates)
 ### [Resources](https://github.com/Ridanisaurus/EmendatusEnigmatica/wiki/Resources)
