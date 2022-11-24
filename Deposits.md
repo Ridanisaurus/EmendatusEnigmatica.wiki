@@ -12,7 +12,8 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 ## Deposit Core module:
 
 ```JSON 
-"type": "string" // required field
+"type": "string" 
+// required field
 ```
 > Determines the type of the deposit. At the moment, there are 3 available deposit types `"emendatusenigmatica:vanilla_deposit"`, `"emendatusenigmatica:sphere_deposit"`, and `"emendatusenigmatica:geode_deposit"`, with more deposits planned for future updates.
 >
