@@ -1,1 +1,1 @@
- 
+[Wiki Homepage](https://emendatus-enigmatica.gitbook.io/emendatus-enigmatica-v2-wiki/)
