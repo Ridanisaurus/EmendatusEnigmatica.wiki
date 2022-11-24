@@ -8,7 +8,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   "id": "coal",
   "source": "vanilla",
   "localizedName": "Coal",
-  "removeDefaultOre": true,
+  "disableDefaultOre": true,
   "processedTypes": [
     "ore",
     "dust",
@@ -36,7 +36,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   "id": "copper",
   "source": "vanilla",
   "localizedName": "Copper",
-  "removeDefaultOre": true,
+  "disableDefaultOre": true,
   "processedTypes": [
 	"ore",
 	"dust",
@@ -62,7 +62,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   "id": "iron",
   "source": "vanilla",
   "localizedName": "Iron",
-  "removeDefaultOre": true,
+  "disableDefaultOre": true,
   "processedTypes": [
     "ore",
     "dust",
@@ -88,7 +88,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   "id": "gold",
   "source": "vanilla",
   "localizedName": "Gold",
-  "removeDefaultOre": true,
+  "disableDefaultOre": true,
   "processedTypes": [
     "ore",
     "dust",
@@ -114,7 +114,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   "id": "lapis",
   "source": "vanilla",
   "localizedName": "Lapis Lazuli",
-  "removeDefaultOre": true,
+  "disableDefaultOre": true,
   "processedTypes": [
     "ore",
     "dust",
@@ -140,7 +140,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   "id": "redstone",
   "source": "vanilla",
   "localizedName": "Redstone",
-  "removeDefaultOre": true,
+  "disableDefaultOre": true,
   "processedTypes": [
     "ore",
     "plate",
@@ -169,7 +169,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   "id": "diamond",
   "source": "vanilla",
   "localizedName": "Diamond",
-  "removeDefaultOre": true,
+  "disableDefaultOre": true,
   "processedTypes": [
     "ore",
     "dust",
@@ -195,7 +195,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   "id": "emerald",
   "source": "vanilla",
   "localizedName": "Emerald",
-  "removeDefaultOre": true,
+  "disableDefaultOre": true,
   "processedTypes": [
     "ore",
     "dust",
@@ -221,7 +221,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
   "id": "quartz",
   "source": "vanilla",
   "localizedName": "Nether Quartz",
-  "removeDefaultOre": true,
+  "disableDefaultOre": true,
   "processedTypes": [
 	"ore",
 	"dust",
