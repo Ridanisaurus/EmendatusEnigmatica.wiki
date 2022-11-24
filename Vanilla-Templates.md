@@ -3,7 +3,7 @@ If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, a
 ## Materials:
 
 ### Coal
-```
+```JSON
 {
   "id": "coal",
   "source": "vanilla",
