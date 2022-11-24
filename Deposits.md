@@ -95,7 +95,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"minYLevel": 24`</sup>
 
 ```JSON
-"maxYLevel": integer
+"maxYLevel": INT
 ```
 <sup>* REQUIRED FIELD</sup>
 > Determines the maximum Y level in which this feature can generate.
