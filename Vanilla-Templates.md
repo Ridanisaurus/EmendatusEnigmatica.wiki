@@ -504,6 +504,49 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
   }
 }
 ```
+```
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [
+  ],
+  "registryName": "vanilla_nether_general_gold_ore_deposit",
+  "config": {
+    "material": "gold",
+    "fillerTypes": [
+      "minecraft_netherrack"
+    ],
+    "chance": 10,
+    "size": 10,
+    "minYLevel": 10,
+    "maxYLevel": 118,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}
+```
+```
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [
+    "minecraft:basalt_deltas"
+  ],
+  "registryName": "vanilla_nether_delta_gold_ore_deposit",
+  "config": {
+    "material": "quartz",
+    "fillerTypes": [
+      "minecraft_netherrack"
+    ],
+    "chance": 20,
+    "size": 10,
+    "minYLevel": 10,
+    "maxYLevel": 118,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}
+```
 
 ### Diamond
 ```
@@ -685,6 +728,51 @@ As of the latest version of Minecraft, some of the Vanilla Ores have multiple sp
     "size": 8,
     "minYLevel": -64,
     "maxYLevel": 15,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}
+```
+
+## Nether Quartz
+```
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [
+  ],
+  "registryName": "vanilla_nether_general_quartz_ore_deposit",
+  "config": {
+    "material": "quartz",
+    "fillerTypes": [
+      "minecraft_netherrack"
+    ],
+    "chance": 16,
+    "size": 14,
+    "minYLevel": 10,
+    "maxYLevel": 118,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}
+```
+```
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [
+    "minecraft:basalt_deltas"
+  ],
+  "registryName": "vanilla_nether_delta_quartz_ore_deposit",
+  "config": {
+    "material": "quartz",
+    "fillerTypes": [
+      "minecraft_netherrack"
+    ],
+    "chance": 32,
+    "size": 14,
+    "minYLevel": 10,
+    "maxYLevel": 118,
     "placement": "uniform",
     "rarity": "common"
   }
