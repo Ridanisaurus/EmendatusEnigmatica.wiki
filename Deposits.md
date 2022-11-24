@@ -27,21 +27,25 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 >
 > <sup>example: `"dimension": "minecraft:the_end"`</sup>
 
-`"biomes": ["string"]`
-
+```JSON
+"biomes": ["string"]
+```
 > A list object which contains a list of strings of which biomes (both vanilla, and modded) should this deposit generation occur.
 > You can leave the list empty and it will flag all the biomes of that deposit's dimension as whitelisted.
 >
 > <sup>example: `"biomes": ["minecraft:dark_forest", "minecraft:plains", "minecraft:savanna"]`</sup>
 
-`"registryName": "string"` - _[* Required]_
-
+```JSON
+"registryName": "string"
+```
+<sup>* REQUIRED FIELD</sup>
 > Used for registry of the ore generation features, and should be a unique identifier for each deposit.
 >
 > <sup>example: `"registryName": "vanilla_nether_uranium_deposit"`</sup>
 
-`"config": { json object }`
-
+```JSON
+"config": { json object }
+```
 > This json object houses the deposit configuration, and based on the `type` of the deposit provided, one of the following modules should be used;
 
 ## Vanilla Deposit Config module:
