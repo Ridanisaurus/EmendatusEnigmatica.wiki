@@ -54,7 +54,6 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 ```JSON
 "material": "string"
 ```
-or
 ```JSON
 "block": "string"
 ```
@@ -63,38 +62,49 @@ or
 >
 > <sup>example: `"material": "zinc"` or `"block": "minecraft:diamond_block"`</sup>
 
-`"fillerTypes": ["string"]` - _[* Required]_
-
+```JSON
+"fillerTypes": ["string"]
+```
+<sup>* REQUIRED FIELD</sup>
 > A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 >
 > <sup>example: `"fillerTypes": ["minecraft_stone", "minecraft_granite", "minecraft_deepslate"]`</sup>
 
-`"chance": integer` - _[* Required]_
-
+```JSON
+"chance": integer
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the chance per chunk of the feature.
 >
 > <sup>example: `"chance": 10`</sup>
 
-`"size": integer` - _[* Required]_
-
+```JSON
+"size": integer
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the size of the feature.
 >
 > <sup>example: `"size": 16`</sup>
 
-`"minYLevel": integer` - _[* Required]_
-
+```JSON
+"minYLevel": integer
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the minimum Y level in which this feature can generate.
 >
 > <sup>example: `"minYLevel": 24`</sup>
 
-`"maxYLevel": integer` - _[* Required]_
-
+```JSON
+"maxYLevel": integer
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the maximum Y level in which this feature can generate.
 >
 > <sup>example: `"maxYLevel": 128`</sup>
 
-`"placement": "string"`
-
+```JSON
+"placement": "string"
+```
 > Determines the placement type of this feature.
 >
 > Options: `uniform` is evenly distributed across the height range, while `triangle` favors the middle of the range.
@@ -102,8 +112,9 @@ or
 > <sup>example: `"placement": "uniform"`</sup>
 
 
-`"rarity": "string"`
-
+```JSON
+"rarity": "string"
+```
 > Determines the general rarity of this feature's occurrence.
 >
 > Options: `common` and `rare`.
