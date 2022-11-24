@@ -2,7 +2,7 @@
 A couple of examples of material files for a Modded Metal, a Vanilla Gem, and an Alloy.
 
 ### Example 1: Aluminum [Modded Metal]
-```
+```JSON
 {
   "id": "aluminum",
   "source": "modded",
@@ -69,7 +69,7 @@ A couple of examples of material files for a Modded Metal, a Vanilla Gem, and an
 ```
 
 ### Example 2: Lapis Lazuli [Vanilla Gem]
-```
+```JSON
 {
   "id": "lapis",
   "source": "vanilla",
@@ -95,7 +95,7 @@ A couple of examples of material files for a Modded Metal, a Vanilla Gem, and an
 ```
 
 ### Example 3: Brass [Alloy]
-```
+```JSON
 {
   "id": "brass",
   "source": "modded",
@@ -140,7 +140,7 @@ A couple of examples of material files for a Modded Metal, a Vanilla Gem, and an
 A couple of examples of strata files for a Modded, and a Vanilla type.
 
 ### Example 1: Minecraft Sand [Vanilla Type]
-```
+```JSON
 {
   "id": "minecraft_sand",
   "baseTexture": "minecraft:block/sand",
@@ -154,7 +154,7 @@ A couple of examples of strata files for a Modded, and a Vanilla type.
 ```
 
 ### Example 2: Undergarden Depthrock [Modded Type]
-```
+```JSON
 {
   "id": "undergarden_depthrock",
   "baseTexture": "undergarden:block/depthrock",
@@ -170,7 +170,7 @@ A couple of examples of strata files for a Modded, and a Vanilla type.
 A couple of examples of deposit files for a Vanilla, a Sphere, and a Geode.
 
 ### Example 1: Uranium [Vanilla Deposit]
-```
+```JSON
 {
   "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "minecraft:overworld",
@@ -194,7 +194,7 @@ A couple of examples of deposit files for a Vanilla, a Sphere, and a Geode.
 ```
 
 ### Example 2: Galena [Sphere Deposit]
-```
+```JSON
 {
   "type": "emendatusenigmatica:sphere_deposit",
   "dimension": "minecraft:the_nether",
@@ -227,7 +227,7 @@ A couple of examples of deposit files for a Vanilla, a Sphere, and a Geode.
 ```
 
 ### Example 3: Vanilla Metal in the Undergarden [Geode Deposit]
-```
+```JSON
 {
   "type": "emendatusenigmatica:geode_deposit",
   "dimension": "undergarden:undergarden",
