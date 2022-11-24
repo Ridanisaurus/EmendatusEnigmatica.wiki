@@ -10,19 +10,18 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 ***
 
 ## Deposit Core module:
-
 ```JSON 
 "type": "string"
 ```
-```JSON
-// Required
-```
+<sup>* REQUIRED FIELD</sup>
 > Determines the type of the deposit. At the moment, there are 3 available deposit types `"emendatusenigmatica:vanilla_deposit"`, `"emendatusenigmatica:sphere_deposit"`, and `"emendatusenigmatica:geode_deposit"`, with more deposits planned for future updates.
 >
 > <sup>example: `"type": "emendatusenigmatica:geode_deposit"`</sup>
 
-`"dimension": "string"` - _[* Required]_
-
+```JSON
+"dimension": "string"
+```
+<sup>* REQUIRED FIELD</sup>
 > Identifies in which dimension should this deposit generation take effect.
 > You can obtain the dimension resource location in-game by using `/execute in` and a list of dimension resource locations will be available for you.
 >
