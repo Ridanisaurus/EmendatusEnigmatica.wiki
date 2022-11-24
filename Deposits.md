@@ -44,14 +44,21 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"registryName": "vanilla_nether_uranium_deposit"`</sup>
 
 ```JSON
-"config": { json object }
+"config": { }
 ```
+<sup>* REQUIRED FIELD</sup>
 > This json object houses the deposit configuration, and based on the `type` of the deposit provided, one of the following modules should be used;
 
 ## Vanilla Deposit Config module:
 
-`"material": "string"` or `"block": "string"` - _[* Required]_
-
+```JSON
+"material": "string"
+```
+or
+```JSON
+"block": "string"
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the material/block that should be used by this deposit for ore generation. The usage of `block` is beneficial for when you want to generate a specific block in the world, like a custom stone for example. If the field is set to `material`, then the value should be the `id` of a material file. Otherwise, the field should be set to `block` and its value should be he Resource Location of a block.
 >
 > <sup>example: `"material": "zinc"` or `"block": "minecraft:diamond_block"`</sup>
