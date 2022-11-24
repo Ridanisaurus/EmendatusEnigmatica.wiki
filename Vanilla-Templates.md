@@ -1,4 +1,4 @@
-Below are a set of Vanilla Material and Deposit files.
+If you would like Emendatus Enigmatica to completely replace the Vanilla Ores, and give me more control over some of its values, the below templates can be used with minor modifications to suit your needs;
 
 ## Materials:
 
