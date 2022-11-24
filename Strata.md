@@ -58,14 +58,14 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"harvestTool": "pickaxe"`</sup>
 
 ```JSON
-"hardness": 0.0f
+"hardness": 0.0
 ```
 > Determines the hardness of the strata ore block.
 >
 > <sup>example: `"hardness": 0.5`</sup>
 
 ```JSON
-"resistance": 0.0f
+"resistance": 0.0
 ```
 > Determines the resistance of the strata ore block.
 >
