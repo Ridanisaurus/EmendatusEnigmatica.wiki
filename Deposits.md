@@ -11,7 +11,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 
 ## Deposit Core module:
 ```JSON 
-"type": "string"
+"type": ""
 ```
 <sup>* REQUIRED FIELD</sup>
 > Determines the type of the deposit. At the moment, there are 3 available deposit types `"emendatusenigmatica:vanilla_deposit"`, `"emendatusenigmatica:sphere_deposit"`, and `"emendatusenigmatica:geode_deposit"`, with more deposits planned for future updates.
@@ -19,7 +19,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"type": "emendatusenigmatica:geode_deposit"`</sup>
 
 ```JSON
-"dimension": "string"
+"dimension": ""
 ```
 <sup>* REQUIRED FIELD</sup>
 > Identifies in which dimension should this deposit generation take effect.
@@ -28,7 +28,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"dimension": "minecraft:the_end"`</sup>
 
 ```JSON
-"biomes": ["string"]
+"biomes": [ ]
 ```
 > A list object which contains a list of strings of which biomes (both vanilla, and modded) should this deposit generation occur.
 > You can leave the list empty and it will flag all the biomes of that deposit's dimension as whitelisted.
@@ -36,7 +36,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"biomes": ["minecraft:dark_forest", "minecraft:plains", "minecraft:savanna"]`</sup>
 
 ```JSON
-"registryName": "string"
+"registryName": ""
 ```
 <sup>* REQUIRED FIELD</sup>
 > Used for registry of the ore generation features, and should be a unique identifier for each deposit.
@@ -52,10 +52,10 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 ## Vanilla Deposit Config module:
 
 ```JSON
-"material": "string"
+"material": ""
 ```
 ```JSON
-"block": "string"
+"block": ""
 ```
 <sup>* REQUIRED FIELD</sup>
 > Determines the material/block that should be used by this deposit for ore generation. The usage of `block` is beneficial for when you want to generate a specific block in the world, like a custom stone for example. If the field is set to `material`, then the value should be the `id` of a material file. Otherwise, the field should be set to `block` and its value should be he Resource Location of a block.
@@ -63,7 +63,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"material": "zinc"` or `"block": "minecraft:diamond_block"`</sup>
 
 ```JSON
-"fillerTypes": ["string"]
+"fillerTypes": [ ]
 ```
 <sup>* REQUIRED FIELD</sup>
 > A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
@@ -71,7 +71,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"fillerTypes": ["minecraft_stone", "minecraft_granite", "minecraft_deepslate"]`</sup>
 
 ```JSON
-"chance": integer
+"chance": 0
 ```
 <sup>* REQUIRED FIELD</sup>
 > Determines the chance per chunk of the feature.
@@ -79,7 +79,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"chance": 10`</sup>
 
 ```JSON
-"size": integer
+"size": 0
 ```
 <sup>* REQUIRED FIELD</sup>
 > Determines the size of the feature.
@@ -87,7 +87,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"size": 16`</sup>
 
 ```JSON
-"minYLevel": integer
+"minYLevel": 0
 ```
 <sup>* REQUIRED FIELD</sup>
 > Determines the minimum Y level in which this feature can generate.
@@ -95,7 +95,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"minYLevel": 24`</sup>
 
 ```JSON
-"maxYLevel": INT
+"maxYLevel": 0
 ```
 <sup>* REQUIRED FIELD</sup>
 > Determines the maximum Y level in which this feature can generate.
@@ -103,7 +103,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 > <sup>example: `"maxYLevel": 128`</sup>
 
 ```JSON
-"placement": "string"
+"placement": ""
 ```
 > Determines the placement type of this feature.
 >
@@ -113,7 +113,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 
 
 ```JSON
-"rarity": "string"
+"rarity": ""
 ```
 > Determines the general rarity of this feature's occurrence.
 >
@@ -123,8 +123,10 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 
 ## Sphere Deposit Config module:
 
-`"blocks": [{objects}]` - _[* Required]_
-
+```JSON
+"blocks": [{ }]
+```
+<sup>* REQUIRED FIELD</sup>
 > A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A Sphere deposit can have an unlimited number of `blocks` objects.
 >
 > - `"material"` This field takes the material `id` as a value.
@@ -134,40 +136,55 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 >
 > <sup>example: `"blocks": [{"material": "iron", "weight": 10}, {"tag": "forge:ores/gold", "weight": 3}, {"block": "minecraft:diamond_block", "weight": 1}]`</sup>
 
-`"fillerTypes": ["string"]` - _[* Required]_
-
+```JSON
+"fillerTypes": [ ]
+```
+<sup>* REQUIRED FIELD</sup>
 > A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 >
 > <sup>example: `"fillerTypes": ["minecraft_stone", "minecraft_granite", "minecraft_deepslate"]`</sup>
 
-`"chance": integer` - _[* Required]_
-
+```JSON
+"chance": 0
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the chance per chunk of the feature.
 >
 > <sup>example: `"chance": 10`</sup>
 
-`"radius": integer` - _[* Required]_
-
+```JSON
+"radius": 0
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the radius of the sphere feature.
 >
 > <sup>example: `"radius": 6`</sup>
 
-`"minYLevel": integer` - _[* Required]_
-
+```JSON
+"minYLevel": 0
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the minimum Y level in which this feature can generate.
 >
 > <sup>example: `"minYLevel": 24`</sup>
 
-`"maxYLevel": integer` - _[* Required]_
-
+```JSON
+"maxYLevel": 0
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the maximum Y level in which this feature can generate.
 >
 > <sup>example: `"maxYLevel": 128`</sup>
 
 ## Geode Deposit Config module:
 
-`"outerShellBlocks": [{objects}]`, `"innerShellBlocks": [{objects}]`, `"innerBlocks": [{objects}]`, and `"fillBlocks": [{objects}]`  - _[* Required]_
-
+```JSON
+"outerShellBlocks": [{ }],
+"innerShellBlocks": [{ }],
+"innerBlocks": [{ }],
+"fillBlocks": [{ }]
+```
+<sup>* REQUIRED FIELDS</sup>
 > A list of objects which contains the `material`, `tag`, or `block` of the feature, and the `weight` of each object. A geode deposit can have an unlimited number of `blocks` objects.
 >
 > To generate a hollow geode, `fillBlocks` can be set to `"minecraft:air"`
@@ -187,32 +204,42 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 >
 > <sup>`"fillBlocks": [{"block": "minecraft:air", "weight": 10}]`</sup>
 
-`"fillerTypes": ["string"]` - _[* Required]_
-
+```JSON
+"fillerTypes": [ ]
+```
+<sup>* REQUIRED FIELD</sup>
 > A list object which contains a list of strings of Strata entries. This field takes a list of strata `id`s as a value.
 >
 > <sup>example: `"fillerTypes": ["minecraft_stone", "minecraft_granite", "minecraft_deepslate"]`</sup>
 
-`"chance": integer` - _[* Required]_
-
+```JSON
+"chance": 0
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the chance per chunk of the feature.
 >
 > <sup>example: `"chance": 10`</sup>
 
-`"radius": integer` - _[* Required]_
-
+```JSON
+"radius": 0
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the radius of the geode feature.
 >
 > <sup>example: `"radius": 6`</sup>
 
-`"minYLevel": integer` - _[* Required]_
-
+```JSON
+"minYLevel": 0
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the minimum Y level in which this feature can generate.
 >
 > <sup>example: `"minYLevel": 24`</sup>
 
-`"maxYLevel": integer` - _[* Required]_
-
+```JSON
+"maxYLevel": 0
+```
+<sup>* REQUIRED FIELD</sup>
 > Determines the maximum Y level in which this feature can generate.
 >
 > <sup>example: `"maxYLevel": 128`</sup>
