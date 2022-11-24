@@ -82,6 +82,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 `"placement": "string"`
 
 > Determines the placement type of this feature.
+>
 > Options: `uniform` is evenly distributed across the height range, while `triangle` favors the middle of the range.
 >
 > <sup>example: `"placement": "uniform"`</sup>
@@ -90,6 +91,7 @@ An example of a complete strata file can be found [here](https://github.com/Rida
 `"rarity": "string"`
 
 > Determines the general rarity of this feature's occurrence.
+>
 > Options: `common` and `rare`.
 >
 > <sup>example: `"rarity": "common"`</sup>
